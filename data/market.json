@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T22:53:03+00:00",
+  "updated_at": "2026-12-01T11:10:33+00:00",
   "fear_greed": {
-    "score": 29.09,
+    "score": 28.83,
     "rating": "fear",
-    "timestamp": "2026-11-30T22:34:04+00:00",
-    "previous_close": 24.89,
-    "previous_1_week": 14.88,
+    "timestamp": "2026-12-01T10:50:16+00:00",
+    "previous_close": 29.09,
+    "previous_1_week": 10.96,
     "previous_1_month": 26.32,
-    "previous_1_year": 21.77,
+    "previous_1_year": 22.09,
     "indicators": {
       "market_momentum_sp500": {
         "score": 10.6,
@@ -26,7 +26,7 @@
         "rating": "fear"
       },
       "junk_bond_demand": {
-        "score": 20.0,
+        "score": 19.8,
         "rating": "extreme fear"
       },
       "market_volatility_vix": {
@@ -1041,31 +1041,31 @@
       },
       {
         "date": "2026-11-30",
-        "score": 29.09
+        "score": 28.83
+      },
+      {
+        "date": "2026-12-01",
+        "score": 28.83
       }
     ],
     "source_url": "https://edition.cnn.com/markets/fear-and-greed",
     "source_note": "CNN USA Fear & Greed. KOSPI-specific index not provided."
   },
   "fx": {
-    "rate": 1333.27,
-    "quote_date": "2026-11-30",
+    "rate": 1329.69,
+    "quote_date": "2026-12-01",
     "source": "Frankfurter central-bank reference rates (not broker FX)"
   },
   "indices": {},
   "stocks": {
     "005930.KS": {
-      "price": 191100.0,
-      "quote_date": "2026-11-30",
+      "price": 194800.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 179500.0,
-      "change": 11600.0,
-      "change_pct": 6.4624,
+      "previous_close": 191100.0,
+      "change": 3700.0,
+      "change_pct": 1.9362,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 261500.0
-        },
         {
           "date": "2026-08-27",
           "close": 266000.0
@@ -1321,6 +1321,10 @@
         {
           "date": "2026-11-30",
           "close": 191100.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 194800.0
         }
       ],
       "high_52w": null,
@@ -1328,9 +1332,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 5.46,
-          "pb": 1.87,
-          "forward_pe": 3.82,
+          "pe": 6.12,
+          "pb": 2.1,
+          "forward_pe": 4.28,
           "eps": 31809.0,
           "bps": 92903.0,
           "roe": 0.1085,
@@ -1339,8 +1343,8 @@
           "net_income": 45206800000000.0,
           "operating_margin": 0.13069642952957367,
           "operating_income": 43601100000000.0,
-          "market_cap": 1016083200000000.0,
-          "dividend_yield": 0.0096
+          "market_cap": 1138855100000000.0,
+          "dividend_yield": 0.030899999999999997
         },
         "annual_income": [
           {
@@ -1363,23 +1367,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:36+00:00",
+        "updated_at": "2026-12-01T11:10:35+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/005930/finance"
       }
     },
     "000660.KS": {
-      "price": 1249000.0,
-      "quote_date": "2026-11-30",
+      "price": 1286000.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 1111000.0,
-      "change": 138000.0,
-      "change_pct": 12.4212,
+      "previous_close": 1249000.0,
+      "change": 37000.0,
+      "change_pct": 2.9624,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 1688000.0
-        },
         {
           "date": "2026-08-27",
           "close": 1730000.0
@@ -1635,6 +1635,10 @@
         {
           "date": "2026-11-30",
           "close": 1249000.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 1286000.0
         }
       ],
       "high_52w": null,
@@ -1642,9 +1646,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 4.08,
-          "pb": 2.46,
-          "forward_pe": 3.02,
+          "pe": 4.92,
+          "pb": 2.96,
+          "forward_pe": 3.63,
           "eps": 261625.0,
           "bps": 433826.0,
           "roe": 0.4415,
@@ -1653,8 +1657,8 @@
           "net_income": 42947900000000.0,
           "operating_margin": 0.48592798314301977,
           "operating_income": 47206300000000.0,
-          "market_cap": 754861400000000.0,
-          "dividend_yield": 0.0028000000000000004
+          "market_cap": 908943600000000.0,
+          "dividend_yield": 0.0183
         },
         "annual_income": [
           {
@@ -1677,23 +1681,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:38+00:00",
+        "updated_at": "2026-12-01T11:10:37+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/000660/finance"
       }
     },
     "000990.KS": {
-      "price": 75100.0,
-      "quote_date": "2026-11-30",
+      "price": 76600.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 70700.0,
-      "change": 4400.0,
-      "change_pct": 6.2235,
+      "previous_close": 75100.0,
+      "change": 1500.0,
+      "change_pct": 1.9973,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 91500.0
-        },
         {
           "date": "2026-08-27",
           "close": 95400.0
@@ -1949,6 +1949,10 @@
         {
           "date": "2026-11-30",
           "close": 75100.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 76600.0
         }
       ],
       "high_52w": null,
@@ -1956,9 +1960,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 10.43,
-          "pb": 1.18,
-          "forward_pe": 8.72,
+          "pe": 11.76,
+          "pb": 1.33,
+          "forward_pe": 9.84,
           "eps": 6511.0,
           "bps": 57528.0,
           "roe": 0.1252,
@@ -1967,8 +1971,8 @@
           "net_income": 252600000000.0,
           "operating_margin": 0.19846836530203263,
           "operating_income": 277300000000.0,
-          "market_cap": 2954000000000.0,
-          "dividend_yield": 0.011899999999999999
+          "market_cap": 3332500000000.0,
+          "dividend_yield": 0.0108
         },
         "annual_income": [
           {
@@ -1991,23 +1995,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:40+00:00",
+        "updated_at": "2026-12-01T11:10:39+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/000990/finance"
       }
     },
     "042700.KS": {
-      "price": 168400.0,
-      "quote_date": "2026-11-30",
+      "price": 175800.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 160800.0,
-      "change": 7600.0,
-      "change_pct": 4.7264,
+      "previous_close": 168400.0,
+      "change": 7400.0,
+      "change_pct": 4.3943,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 219500.0
-        },
         {
           "date": "2026-08-27",
           "close": 222000.0
@@ -2263,6 +2263,10 @@
         {
           "date": "2026-11-30",
           "close": 168400.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 175800.0
         }
       ],
       "high_52w": null,
@@ -2270,8 +2274,8 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 75.24,
-          "pb": 18.33,
+          "pe": 87.59,
+          "pb": 21.33,
           "forward_pe": null,
           "eps": 2007.0,
           "bps": 8240.0,
@@ -2281,8 +2285,8 @@
           "net_income": 214000000000.0,
           "operating_margin": 0.4359285590428299,
           "operating_income": 251400000000.0,
-          "market_cap": 14392100000000.0,
-          "dividend_yield": 0.0053
+          "market_cap": 16755900000000.0,
+          "dividend_yield": 0.0048
         },
         "annual_income": [
           {
@@ -2305,23 +2309,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:42+00:00",
+        "updated_at": "2026-12-01T11:10:41+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/042700/finance"
       }
     },
     "035420.KS": {
-      "price": 164400.0,
-      "quote_date": "2026-11-30",
+      "price": 165300.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 164000.0,
-      "change": 400.0,
-      "change_pct": 0.2439,
+      "previous_close": 164400.0,
+      "change": 900.0,
+      "change_pct": 0.5474,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 220000.0
-        },
         {
           "date": "2026-08-27",
           "close": 216500.0
@@ -2577,6 +2577,10 @@
         {
           "date": "2026-11-30",
           "close": 164400.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 165300.0
         }
       ],
       "high_52w": null,
@@ -2584,9 +2588,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 14.86,
-          "pb": 0.88,
-          "forward_pe": 14.01,
+          "pe": 15.21,
+          "pb": 0.9,
+          "forward_pe": 14.34,
           "eps": 10869.0,
           "bps": 183891.0,
           "roe": 0.0736,
@@ -2595,8 +2599,8 @@
           "net_income": 1818700000000.0,
           "operating_margin": 0.1834732031574574,
           "operating_income": 2208100000000.0,
-          "market_cap": 24568400000000.0,
-          "dividend_yield": 0.0163
+          "market_cap": 26230600000000.0,
+          "dividend_yield": 0.016
         },
         "annual_income": [
           {
@@ -2619,23 +2623,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:44+00:00",
+        "updated_at": "2026-12-01T11:10:42+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/035420/finance"
       }
     },
     "035720.KS": {
-      "price": 31450.0,
-      "quote_date": "2026-11-30",
+      "price": 30950.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 31300.0,
-      "change": 150.0,
-      "change_pct": 0.4792,
+      "previous_close": 31450.0,
+      "change": -500.0,
+      "change_pct": -1.5898,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 36350.0
-        },
         {
           "date": "2026-08-27",
           "close": 36000.0
@@ -2891,6 +2891,10 @@
         {
           "date": "2026-11-30",
           "close": 31450.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 30950.0
         }
       ],
       "high_52w": null,
@@ -2898,9 +2902,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 35.58,
-          "pb": 1.15,
-          "forward_pe": 26.38,
+          "pe": 35.99,
+          "pb": 1.16,
+          "forward_pe": 26.66,
           "eps": 860.0,
           "bps": 26712.0,
           "roe": 0.045899999999999996,
@@ -2909,8 +2913,8 @@
           "net_income": 518000000000.0,
           "operating_margin": 0.09038041263844131,
           "operating_income": 732000000000.0,
-          "market_cap": 13555800000000.0,
-          "dividend_yield": 0.0025
+          "market_cap": 13710900000000.0,
+          "dividend_yield": 0.0024
         },
         "annual_income": [
           {
@@ -2933,23 +2937,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:46+00:00",
+        "updated_at": "2026-12-01T11:10:44+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/035720/finance"
       }
     },
     "005380.KS": {
       "price": 281000.0,
-      "quote_date": "2026-11-30",
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 270500.0,
-      "change": 10500.0,
-      "change_pct": 3.8817,
+      "previous_close": 281000.0,
+      "change": 0.0,
+      "change_pct": 0.0,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 408000.0
-        },
         {
           "date": "2026-08-27",
           "close": 398000.0
@@ -3205,6 +3205,10 @@
         {
           "date": "2026-11-30",
           "close": 281000.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 281000.0
         }
       ],
       "high_52w": null,
@@ -3212,9 +3216,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 9.09,
-          "pb": 0.59,
-          "forward_pe": 7.82,
+          "pe": 9.82,
+          "pb": 0.63,
+          "forward_pe": 8.55,
           "eps": 28621.0,
           "bps": 443872.0,
           "roe": 0.08410000000000001,
@@ -3223,8 +3227,8 @@
           "net_income": 10364800000000.0,
           "operating_margin": 0.06157112982505121,
           "operating_income": 11467900000000.0,
-          "market_cap": 52952200000000.0,
-          "dividend_yield": 0.0384
+          "market_cap": 57174100000000.0,
+          "dividend_yield": 0.0355
         },
         "annual_income": [
           {
@@ -3247,23 +3251,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:47+00:00",
+        "updated_at": "2026-12-01T11:10:46+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/005380/finance"
       }
     },
     "000270.KS": {
-      "price": 97900.0,
-      "quote_date": "2026-11-30",
+      "price": 98800.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 95100.0,
-      "change": 2800.0,
-      "change_pct": 2.9443,
+      "previous_close": 97900.0,
+      "change": 900.0,
+      "change_pct": 0.9193,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 131400.0
-        },
         {
           "date": "2026-08-27",
           "close": 126100.0
@@ -3519,6 +3519,10 @@
         {
           "date": "2026-11-30",
           "close": 97900.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 98800.0
         }
       ],
       "high_52w": null,
@@ -3526,9 +3530,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 5.31,
-          "pb": 0.59,
-          "forward_pe": 5.28,
+          "pe": 5.58,
+          "pb": 0.62,
+          "forward_pe": 5.55,
           "eps": 17708.0,
           "bps": 160222.0,
           "roe": 0.1292,
@@ -3537,8 +3541,8 @@
           "net_income": 7554200000000.0,
           "operating_margin": 0.07953415471579425,
           "operating_income": 9078100000000.0,
-          "market_cap": 36698800000000.0,
-          "dividend_yield": 0.0723
+          "market_cap": 38572800000000.0,
+          "dividend_yield": 0.0687
         },
         "annual_income": [
           {
@@ -3561,23 +3565,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:49+00:00",
+        "updated_at": "2026-12-01T11:10:48+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/000270/finance"
       }
     },
     "012330.KS": {
-      "price": 357000.0,
-      "quote_date": "2026-11-30",
+      "price": 344500.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 340000.0,
-      "change": 17000.0,
-      "change_pct": 5.0,
+      "previous_close": 357000.0,
+      "change": -12500.0,
+      "change_pct": -3.5014,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 464000.0
-        },
         {
           "date": "2026-08-27",
           "close": 451500.0
@@ -3833,6 +3833,10 @@
         {
           "date": "2026-11-30",
           "close": 357000.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 344500.0
         }
       ],
       "high_52w": null,
@@ -3840,9 +3844,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 9.19,
-          "pb": 0.6,
-          "forward_pe": 8.31,
+          "pe": 9.46,
+          "pb": 0.61,
+          "forward_pe": 8.56,
           "eps": 36399.0,
           "bps": 560786.0,
           "roe": 0.0768,
@@ -3851,8 +3855,8 @@
           "net_income": 3664700000000.0,
           "operating_margin": 0.05493462656725258,
           "operating_income": 3357500000000.0,
-          "market_cap": 30045000000000.0,
-          "dividend_yield": 0.0194
+          "market_cap": 30943200000000.0,
+          "dividend_yield": 0.0182
         },
         "annual_income": [
           {
@@ -3875,23 +3879,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:51+00:00",
+        "updated_at": "2026-12-01T11:10:49+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/012330/finance"
       }
     },
     "373220.KS": {
-      "price": 322000.0,
-      "quote_date": "2026-11-30",
+      "price": 324500.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 316000.0,
-      "change": 6000.0,
-      "change_pct": 1.8987,
+      "previous_close": 322000.0,
+      "change": 2500.0,
+      "change_pct": 0.7764,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 351000.0
-        },
         {
           "date": "2026-08-27",
           "close": 370500.0
@@ -4147,6 +4147,10 @@
         {
           "date": "2026-11-30",
           "close": 322000.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 324500.0
         }
       ],
       "high_52w": null,
@@ -4155,7 +4159,7 @@
       "fundamentals": {
         "metrics": {
           "pe": null,
-          "pb": 3.79,
+          "pb": 4.03,
           "forward_pe": null,
           "eps": -10307.0,
           "bps": 80543.0,
@@ -4165,7 +4169,7 @@
           "net_income": 80800000000.0,
           "operating_margin": 0.056865130661800115,
           "operating_income": 1346100000000.0,
-          "market_cap": 71370000000000.0,
+          "market_cap": 75933000000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -4189,23 +4193,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:53+00:00",
+        "updated_at": "2026-12-01T11:10:51+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/373220/finance"
       }
     },
     "006400.KS": {
-      "price": 471500.0,
-      "quote_date": "2026-11-30",
+      "price": 480000.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 452500.0,
-      "change": 19000.0,
-      "change_pct": 4.1989,
+      "previous_close": 471500.0,
+      "change": 8500.0,
+      "change_pct": 1.8028,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 516000.0
-        },
         {
           "date": "2026-08-27",
           "close": 569000.0
@@ -4461,6 +4461,10 @@
         {
           "date": "2026-11-30",
           "close": 471500.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 480000.0
         }
       ],
       "high_52w": null,
@@ -4468,9 +4472,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 59.47,
-          "pb": 1.47,
-          "forward_pe": 42.73,
+          "pe": 66.85,
+          "pb": 1.65,
+          "forward_pe": 46.04,
           "eps": 7180.0,
           "bps": 291198.0,
           "roe": -0.0315,
@@ -4479,7 +4483,7 @@
           "net_income": -584900000000.0,
           "operating_margin": -0.1298288195255791,
           "operating_income": -1722400000000.0,
-          "market_cap": 34410000000000.0,
+          "market_cap": 38681100000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -4503,23 +4507,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:55+00:00",
+        "updated_at": "2026-12-01T11:10:53+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/006400/finance"
       }
     },
     "051910.KS": {
-      "price": 223500.0,
-      "quote_date": "2026-11-30",
+      "price": 226000.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 219000.0,
-      "change": 4500.0,
-      "change_pct": 2.0548,
+      "previous_close": 223500.0,
+      "change": 2500.0,
+      "change_pct": 1.1186,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 263500.0
-        },
         {
           "date": "2026-08-27",
           "close": 274500.0
@@ -4775,6 +4775,10 @@
         {
           "date": "2026-11-30",
           "close": 223500.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 226000.0
         }
       ],
       "high_52w": null,
@@ -4783,7 +4787,7 @@
       "fundamentals": {
         "metrics": {
           "pe": null,
-          "pb": 0.51,
+          "pb": 0.56,
           "forward_pe": null,
           "eps": -29125.0,
           "bps": 406427.0,
@@ -4793,8 +4797,8 @@
           "net_income": -977100000000.0,
           "operating_margin": 0.025709632893699843,
           "operating_income": 1180900000000.0,
-          "market_cap": 14753800000000.0,
-          "dividend_yield": 0.0096
+          "market_cap": 15953900000000.0,
+          "dividend_yield": 0.009000000000000001
         },
         "annual_income": [
           {
@@ -4817,23 +4821,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:56+00:00",
+        "updated_at": "2026-12-01T11:10:55+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/051910/finance"
       }
     },
     "247540.KQ": {
-      "price": 95300.0,
-      "quote_date": "2026-11-30",
+      "price": 94500.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 91900.0,
-      "change": 3400.0,
-      "change_pct": 3.6997,
+      "previous_close": 95300.0,
+      "change": -800.0,
+      "change_pct": -0.8395,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 109744.0
-        },
         {
           "date": "2026-08-27",
           "close": 116142.0
@@ -5089,6 +5089,10 @@
         {
           "date": "2026-11-30",
           "close": 95300.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 94500.0
         }
       ],
       "high_52w": null,
@@ -5096,8 +5100,8 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 745.95,
-          "pb": 5.07,
+          "pe": 851.35,
+          "pb": 5.79,
           "forward_pe": null,
           "eps": 111.0,
           "bps": 16325.0,
@@ -5107,8 +5111,8 @@
           "net_income": 91600000000.0,
           "operating_margin": 0.05660451888133986,
           "operating_income": 143300000000.0,
-          "market_cap": 8920200000000.0,
-          "dividend_yield": 0.0012
+          "market_cap": 10180600000000.0,
+          "dividend_yield": 0.0011
         },
         "annual_income": [
           {
@@ -5131,23 +5135,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:20:58+00:00",
+        "updated_at": "2026-12-01T11:10:56+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/247540/finance"
       }
     },
     "086520.KQ": {
-      "price": 75800.0,
-      "quote_date": "2026-11-30",
+      "price": 75100.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 73400.0,
-      "change": 2400.0,
-      "change_pct": 3.2698,
+      "previous_close": 75800.0,
+      "change": -700.0,
+      "change_pct": -0.9235,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 87000.0
-        },
         {
           "date": "2026-08-27",
           "close": 92000.0
@@ -5403,6 +5403,10 @@
         {
           "date": "2026-11-30",
           "close": 75800.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 75100.0
         }
       ],
       "high_52w": null,
@@ -5410,19 +5414,19 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 63.32,
-          "pb": 3.99,
+          "pe": null,
+          "pb": 4.64,
           "forward_pe": null,
-          "eps": 1036.0,
-          "bps": 16456.0,
+          "eps": -103.0,
+          "bps": 16180.0,
           "roe": -0.0839,
           "profit_margin": -0.03091122179900381,
           "revenue": 3413000000000.0,
           "net_income": -105500000000.0,
           "operating_margin": 0.06264283621447407,
           "operating_income": 213800000000.0,
-          "market_cap": 8906900000000.0,
-          "dividend_yield": 0.0023
+          "market_cap": 10196800000000.0,
+          "dividend_yield": 0.002
         },
         "annual_income": [
           {
@@ -5445,23 +5449,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:00+00:00",
+        "updated_at": "2026-12-01T11:10:58+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/086520/finance"
       }
     },
     "207940.KS": {
-      "price": 1347000.0,
-      "quote_date": "2026-11-30",
+      "price": 1307000.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
       "previous_close": 1347000.0,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "change": -40000.0,
+      "change_pct": -2.9696,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 1586691.0
-        },
         {
           "date": "2026-08-27",
           "close": 1581729.0
@@ -5717,6 +5717,10 @@
         {
           "date": "2026-11-30",
           "close": 1347000.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 1307000.0
         }
       ],
       "high_52w": null,
@@ -5724,9 +5728,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 36.67,
-          "pb": 7.24,
-          "forward_pe": 34.19,
+          "pe": 35.52,
+          "pb": 7.01,
+          "forward_pe": 33.23,
           "eps": 36792.0,
           "bps": 186350.0,
           "roe": 0.19440000000000002,
@@ -5735,7 +5739,7 @@
           "net_income": 1784400000000.0,
           "operating_margin": 0.4540706605222734,
           "operating_income": 2069200000000.0,
-          "market_cap": 62446500000000.0,
+          "market_cap": 63469200000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -5759,23 +5763,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:02+00:00",
+        "updated_at": "2026-12-01T11:11:00+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/207940/finance"
       }
     },
     "068270.KS": {
       "price": 222000.0,
-      "quote_date": "2026-11-30",
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 221000.0,
-      "change": 1000.0,
-      "change_pct": 0.4525,
+      "previous_close": 222000.0,
+      "change": 0.0,
+      "change_pct": 0.0,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 193400.0
-        },
         {
           "date": "2026-08-27",
           "close": 191300.0
@@ -6031,6 +6031,10 @@
         {
           "date": "2026-11-30",
           "close": 222000.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 222000.0
         }
       ],
       "high_52w": null,
@@ -6038,9 +6042,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 38.78,
-          "pb": 2.83,
-          "forward_pe": 35.8,
+          "pe": 39.95,
+          "pb": 2.92,
+          "forward_pe": 37.04,
           "eps": 5557.0,
           "bps": 76110.0,
           "roe": 0.0594,
@@ -6049,8 +6053,8 @@
           "net_income": 1031500000000.0,
           "operating_margin": 0.28072072072072074,
           "operating_income": 1168500000000.0,
-          "market_cap": 50023800000000.0,
-          "dividend_yield": 0.0033
+          "market_cap": 51532700000000.0,
+          "dividend_yield": 0.0032
         },
         "annual_income": [
           {
@@ -6073,23 +6077,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:03+00:00",
+        "updated_at": "2026-12-01T11:11:01+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/068270/finance"
       }
     },
     "000100.KS": {
-      "price": 82100.0,
-      "quote_date": "2026-11-30",
+      "price": 81400.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 83000.0,
-      "change": -900.0,
-      "change_pct": -1.0843,
+      "previous_close": 82100.0,
+      "change": -700.0,
+      "change_pct": -0.8526,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 86700.0
-        },
         {
           "date": "2026-08-27",
           "close": 82700.0
@@ -6345,6 +6345,10 @@
         {
           "date": "2026-11-30",
           "close": 82100.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 81400.0
         }
       ],
       "high_52w": null,
@@ -6352,9 +6356,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 28.08,
-          "pb": 2.56,
-          "forward_pe": 41.1,
+          "pe": 27.97,
+          "pb": 2.55,
+          "forward_pe": 40.95,
           "eps": 2910.0,
           "bps": 31973.0,
           "roe": 0.08810000000000001,
@@ -6363,7 +6367,7 @@
           "net_income": 185300000000.0,
           "operating_margin": 0.04774535809018567,
           "operating_income": 104400000000.0,
-          "market_cap": 6014400000000.0,
+          "market_cap": 5992300000000.0,
           "dividend_yield": 0.0073
         },
         "annual_income": [
@@ -6387,23 +6391,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:05+00:00",
+        "updated_at": "2026-12-01T11:11:03+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/000100/finance"
       }
     },
     "105560.KS": {
-      "price": 145900.0,
-      "quote_date": "2026-11-30",
+      "price": 151000.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 145500.0,
-      "change": 400.0,
-      "change_pct": 0.2749,
+      "previous_close": 145900.0,
+      "change": 5100.0,
+      "change_pct": 3.4955,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 166600.0
-        },
         {
           "date": "2026-08-27",
           "close": 168100.0
@@ -6659,6 +6659,10 @@
         {
           "date": "2026-11-30",
           "close": 145900.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 151000.0
         }
       ],
       "high_52w": null,
@@ -6666,9 +6670,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 8.77,
-          "pb": 0.85,
-          "forward_pe": 7.93,
+          "pe": 9.02,
+          "pb": 0.88,
+          "forward_pe": 8.16,
           "eps": 16744.0,
           "bps": 172316.0,
           "roe": 0.0998,
@@ -6677,8 +6681,8 @@
           "net_income": 5840700000000.0,
           "operating_margin": 0.10485813861015601,
           "operating_income": 8517700000000.0,
-          "market_cap": 52085900000000.0,
-          "dividend_yield": 0.0297
+          "market_cap": 53557800000000.0,
+          "dividend_yield": 0.0349
         },
         "annual_income": [
           {
@@ -6701,23 +6705,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:07+00:00",
+        "updated_at": "2026-12-01T11:11:04+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/105560/finance"
       }
     },
     "055550.KS": {
-      "price": 85500.0,
-      "quote_date": "2026-11-30",
+      "price": 87700.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 84000.0,
-      "change": 1500.0,
-      "change_pct": 1.7857,
+      "previous_close": 85500.0,
+      "change": 2200.0,
+      "change_pct": 2.5731,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 107400.0
-        },
         {
           "date": "2026-08-27",
           "close": 108800.0
@@ -6973,6 +6973,10 @@
         {
           "date": "2026-11-30",
           "close": 85500.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 87700.0
         }
       ],
       "high_52w": null,
@@ -6980,9 +6984,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 7.66,
-          "pb": 0.67,
-          "forward_pe": 6.96,
+          "pe": 7.85,
+          "pb": 0.69,
+          "forward_pe": 7.13,
           "eps": 11174.0,
           "bps": 128024.0,
           "roe": 0.0872,
@@ -6991,8 +6995,8 @@
           "net_income": 5084500000000.0,
           "operating_margin": 0.10858353173989672,
           "operating_income": 7023400000000.0,
-          "market_cap": 39625200000000.0,
-          "dividend_yield": 0.030299999999999997
+          "market_cap": 40597400000000.0,
+          "dividend_yield": 0.0363
         },
         "annual_income": [
           {
@@ -7015,23 +7019,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:09+00:00",
+        "updated_at": "2026-12-01T11:11:06+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/055550/finance"
       }
     },
     "086790.KS": {
-      "price": 118700.0,
-      "quote_date": "2026-11-30",
+      "price": 121600.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 118400.0,
-      "change": 300.0,
-      "change_pct": 0.2534,
+      "previous_close": 118700.0,
+      "change": 2900.0,
+      "change_pct": 2.4431,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 133200.0
-        },
         {
           "date": "2026-08-27",
           "close": 133600.0
@@ -7287,6 +7287,10 @@
         {
           "date": "2026-11-30",
           "close": 118700.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 121600.0
         }
       ],
       "high_52w": null,
@@ -7294,9 +7298,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 8.21,
+          "pe": 8.25,
           "pb": 0.69,
-          "forward_pe": 7.56,
+          "forward_pe": 7.6,
           "eps": 14731.0,
           "bps": 175497.0,
           "roe": 0.0917,
@@ -7305,8 +7309,8 @@
           "net_income": 4036600000000.0,
           "operating_margin": 0.07761271532092899,
           "operating_income": 5350900000000.0,
-          "market_cap": 32559200000000.0,
-          "dividend_yield": 0.0339
+          "market_cap": 32720600000000.0,
+          "dividend_yield": 0.0407
         },
         "annual_income": [
           {
@@ -7329,23 +7333,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:10+00:00",
+        "updated_at": "2026-12-01T11:11:08+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/086790/finance"
       }
     },
     "316140.KS": {
-      "price": 31250.0,
-      "quote_date": "2026-11-30",
+      "price": 31400.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 31100.0,
+      "previous_close": 31250.0,
       "change": 150.0,
-      "change_pct": 0.4823,
+      "change_pct": 0.48,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 33000.0
-        },
         {
           "date": "2026-08-27",
           "close": 32950.0
@@ -7601,6 +7601,10 @@
         {
           "date": "2026-11-30",
           "close": 31250.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 31400.0
         }
       ],
       "high_52w": null,
@@ -7608,9 +7612,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 7.3,
+          "pe": 7.26,
           "pb": 0.59,
-          "forward_pe": 7.1,
+          "forward_pe": 7.07,
           "eps": 4324.0,
           "bps": 53410.0,
           "roe": 0.0891,
@@ -7619,8 +7623,8 @@
           "net_income": 3227500000000.0,
           "operating_margin": 0.08844624582414726,
           "operating_income": 3674800000000.0,
-          "market_cap": 23243800000000.0,
-          "dividend_yield": 0.0431
+          "market_cap": 23133300000000.0,
+          "dividend_yield": 0.0455
         },
         "annual_income": [
           {
@@ -7643,23 +7647,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:12+00:00",
+        "updated_at": "2026-12-01T11:11:10+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/316140/finance"
       }
     },
     "017670.KS": {
-      "price": 67600.0,
-      "quote_date": "2026-11-30",
+      "price": 67400.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 65600.0,
-      "change": 2000.0,
-      "change_pct": 3.0488,
+      "previous_close": 67600.0,
+      "change": -200.0,
+      "change_pct": -0.2959,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 99600.0
-        },
         {
           "date": "2026-08-27",
           "close": 99100.0
@@ -7915,6 +7915,10 @@
         {
           "date": "2026-11-30",
           "close": 67600.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 67400.0
         }
       ],
       "high_52w": null,
@@ -7922,9 +7926,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 10.62,
-          "pb": 0.9,
-          "forward_pe": 9.84,
+          "pe": 10.98,
+          "pb": 0.93,
+          "forward_pe": 10.17,
           "eps": 6140.0,
           "bps": 72475.0,
           "roe": 0.0333,
@@ -7933,7 +7937,7 @@
           "net_income": 375100000000.0,
           "operating_margin": 0.0627631702067933,
           "operating_income": 1073200000000.0,
-          "market_cap": 14004300000000.0,
+          "market_cap": 14476800000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -7957,23 +7961,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:14+00:00",
+        "updated_at": "2026-12-01T11:11:12+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/017670/finance"
       }
     },
     "030200.KS": {
-      "price": 44250.0,
-      "quote_date": "2026-11-30",
+      "price": 43850.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 44800.0,
-      "change": -550.0,
-      "change_pct": -1.2277,
+      "previous_close": 44250.0,
+      "change": -400.0,
+      "change_pct": -0.904,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 53300.0
-        },
         {
           "date": "2026-08-27",
           "close": 53900.0
@@ -8229,6 +8229,10 @@
         {
           "date": "2026-11-30",
           "close": 44250.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 43850.0
         }
       ],
       "high_52w": null,
@@ -8236,9 +8240,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 9.46,
-          "pb": 0.59,
-          "forward_pe": 8.37,
+          "pe": 9.02,
+          "pb": 0.57,
+          "forward_pe": 7.97,
           "eps": 4862.0,
           "bps": 77504.0,
           "roe": 0.10220000000000001,
@@ -8247,8 +8251,8 @@
           "net_income": 1836800000000.0,
           "operating_margin": 0.08741971803060451,
           "operating_income": 2469100000000.0,
-          "market_cap": 11593000000000.0,
-          "dividend_yield": 0.052199999999999996
+          "market_cap": 11051200000000.0,
+          "dividend_yield": 0.0546
         },
         "annual_income": [
           {
@@ -8271,23 +8275,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:15+00:00",
+        "updated_at": "2026-12-01T11:11:14+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/030200/finance"
       }
     },
     "015760.KS": {
-      "price": 26650.0,
-      "quote_date": "2026-11-30",
+      "price": 26800.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 26150.0,
-      "change": 500.0,
-      "change_pct": 1.912,
+      "previous_close": 26650.0,
+      "change": 150.0,
+      "change_pct": 0.5629,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 34800.0
-        },
         {
           "date": "2026-08-27",
           "close": 33950.0
@@ -8543,6 +8543,10 @@
         {
           "date": "2026-11-30",
           "close": 26650.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 26800.0
         }
       ],
       "high_52w": null,
@@ -8550,9 +8554,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 3.35,
-          "pb": 0.33,
-          "forward_pe": 5.7,
+          "pe": 3.5,
+          "pb": 0.34,
+          "forward_pe": 5.94,
           "eps": 7666.0,
           "bps": 78770.0,
           "roe": 0.19399999999999998,
@@ -8561,8 +8565,8 @@
           "net_income": 8666700000000.0,
           "operating_margin": 0.13846553346888463,
           "operating_income": 13490600000000.0,
-          "market_cap": 16498500000000.0,
-          "dividend_yield": 0.06
+          "market_cap": 17204600000000.0,
+          "dividend_yield": 0.0579
         },
         "annual_income": [
           {
@@ -8585,23 +8589,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:17+00:00",
+        "updated_at": "2026-12-01T11:11:15+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/015760/finance"
       }
     },
     "034020.KS": {
-      "price": 47200.0,
-      "quote_date": "2026-11-30",
+      "price": 49200.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 44100.0,
-      "change": 3100.0,
-      "change_pct": 7.0295,
+      "previous_close": 47200.0,
+      "change": 2000.0,
+      "change_pct": 4.2373,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 85800.0
-        },
         {
           "date": "2026-08-27",
           "close": 85900.0
@@ -8857,6 +8857,10 @@
         {
           "date": "2026-11-30",
           "close": 47200.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 49200.0
         }
       ],
       "high_52w": null,
@@ -8864,9 +8868,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 121.83,
-          "pb": 3.55,
-          "forward_pe": 96.27,
+          "pe": 145.13,
+          "pb": 4.22,
+          "forward_pe": 114.69,
           "eps": 339.0,
           "bps": 11648.0,
           "roe": 0.0111,
@@ -8875,7 +8879,7 @@
           "net_income": 205200000000.0,
           "operating_margin": 0.04471242063794488,
           "operating_income": 762700000000.0,
-          "market_cap": 26455200000000.0,
+          "market_cap": 31515600000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -8899,23 +8903,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:19+00:00",
+        "updated_at": "2026-12-01T11:11:17+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/034020/finance"
       }
     },
     "009540.KS": {
-      "price": 238500.0,
-      "quote_date": "2026-11-30",
+      "price": 242500.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 231000.0,
-      "change": 7500.0,
-      "change_pct": 3.2468,
+      "previous_close": 238500.0,
+      "change": 4000.0,
+      "change_pct": 1.6771,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 360500.0
-        },
         {
           "date": "2026-08-27",
           "close": 360500.0
@@ -9171,6 +9171,10 @@
         {
           "date": "2026-11-30",
           "close": 238500.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 242500.0
         }
       ],
       "high_52w": null,
@@ -9178,9 +9182,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 4.65,
-          "pb": 1.07,
-          "forward_pe": 4.26,
+          "pe": 4.99,
+          "pb": 1.15,
+          "forward_pe": 4.58,
           "eps": 48585.0,
           "bps": 210579.0,
           "roe": 0.1778,
@@ -9189,8 +9193,8 @@
           "net_income": 2928400000000.0,
           "operating_margin": 0.1304404473962022,
           "operating_income": 3904500000000.0,
-          "market_cap": 15994700000000.0,
-          "dividend_yield": 0.054400000000000004
+          "market_cap": 17162500000000.0,
+          "dividend_yield": 0.0654
         },
         "annual_income": [
           {
@@ -9213,23 +9217,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:21+00:00",
+        "updated_at": "2026-12-01T11:11:19+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/009540/finance"
       }
     },
     "010140.KS": {
-      "price": 15070.0,
-      "quote_date": "2026-11-30",
+      "price": 16370.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 14620.0,
-      "change": 450.0,
-      "change_pct": 3.078,
+      "previous_close": 15070.0,
+      "change": 1300.0,
+      "change_pct": 8.6264,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 20700.0
-        },
         {
           "date": "2026-08-27",
           "close": 21000.0
@@ -9485,6 +9485,10 @@
         {
           "date": "2026-11-30",
           "close": 15070.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 16370.0
         }
       ],
       "high_52w": null,
@@ -9492,9 +9496,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 13.93,
-          "pb": 2.89,
-          "forward_pe": 11.4,
+          "pe": 16.11,
+          "pb": 3.35,
+          "forward_pe": 13.17,
           "eps": 1016.0,
           "bps": 4893.0,
           "roe": 0.1373,
@@ -9503,7 +9507,7 @@
           "net_income": 535800000000.0,
           "operating_margin": 0.08095774647887324,
           "operating_income": 862200000000.0,
-          "market_cap": 12452000000000.0,
+          "market_cap": 14405600000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -9527,23 +9531,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:22+00:00",
+        "updated_at": "2026-12-01T11:11:20+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/010140/finance"
       }
     },
     "042660.KS": {
-      "price": 46550.0,
-      "quote_date": "2026-11-30",
+      "price": 48700.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 44350.0,
-      "change": 2200.0,
-      "change_pct": 4.9605,
+      "previous_close": 46550.0,
+      "change": 2150.0,
+      "change_pct": 4.6187,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 87300.0
-        },
         {
           "date": "2026-08-27",
           "close": 89600.0
@@ -9799,6 +9799,10 @@
         {
           "date": "2026-11-30",
           "close": 46550.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 48700.0
         }
       ],
       "high_52w": null,
@@ -9806,9 +9810,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 6.62,
-          "pb": 1.74,
-          "forward_pe": 7.59,
+          "pe": 7.65,
+          "pb": 2.01,
+          "forward_pe": 8.79,
           "eps": 6364.0,
           "bps": 24248.0,
           "roe": 0.2259,
@@ -9817,7 +9821,7 @@
           "net_income": 1245900000000.0,
           "operating_margin": 0.09133648844213244,
           "operating_income": 1167600000000.0,
-          "market_cap": 12915300000000.0,
+          "market_cap": 14922300000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -9841,23 +9845,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:24+00:00",
+        "updated_at": "2026-12-01T11:11:22+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/042660/finance"
       }
     },
     "012450.KS": {
-      "price": 676000.0,
-      "quote_date": "2026-11-30",
+      "price": 692000.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 661000.0,
-      "change": 15000.0,
-      "change_pct": 2.2693,
+      "previous_close": 676000.0,
+      "change": 16000.0,
+      "change_pct": 2.3669,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 1087000.0
-        },
         {
           "date": "2026-08-27",
           "close": 1150000.0
@@ -10113,6 +10113,10 @@
         {
           "date": "2026-11-30",
           "close": 676000.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 692000.0
         }
       ],
       "high_52w": null,
@@ -10120,9 +10124,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 22.18,
-          "pb": 2.91,
-          "forward_pe": 19.26,
+          "pe": 24.4,
+          "pb": 3.2,
+          "forward_pe": 21.75,
           "eps": 28364.0,
           "bps": 216471.0,
           "roe": 0.19140000000000001,
@@ -10131,8 +10135,8 @@
           "net_income": 2202000000000.0,
           "operating_margin": 0.11569155410086544,
           "operating_income": 3089300000000.0,
-          "market_cap": 32433400000000.0,
-          "dividend_yield": 0.0111
+          "market_cap": 35681900000000.0,
+          "dividend_yield": 0.0103
         },
         "annual_income": [
           {
@@ -10155,23 +10159,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:26+00:00",
+        "updated_at": "2026-12-01T11:11:24+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/012450/finance"
       }
     },
     "005490.KS": {
-      "price": 262000.0,
-      "quote_date": "2026-11-30",
+      "price": 263000.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 258000.0,
-      "change": 4000.0,
-      "change_pct": 1.5504,
+      "previous_close": 262000.0,
+      "change": 1000.0,
+      "change_pct": 0.3817,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 328000.0
-        },
         {
           "date": "2026-08-27",
           "close": 339500.0
@@ -10427,6 +10427,10 @@
         {
           "date": "2026-11-30",
           "close": 262000.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 263000.0
         }
       ],
       "high_52w": null,
@@ -10434,9 +10438,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 17.21,
-          "pb": 0.34,
-          "forward_pe": 11.8,
+          "pe": 18.03,
+          "pb": 0.35,
+          "forward_pe": 12.36,
           "eps": 14587.0,
           "bps": 742630.0,
           "roe": 0.0118,
@@ -10445,8 +10449,8 @@
           "net_income": 504400000000.0,
           "operating_margin": 0.026443340970172906,
           "operating_income": 1827100000000.0,
-          "market_cap": 19889600000000.0,
-          "dividend_yield": 0.0398
+          "market_cap": 20840500000000.0,
+          "dividend_yield": 0.032799999999999996
         },
         "annual_income": [
           {
@@ -10469,23 +10473,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:27+00:00",
+        "updated_at": "2026-12-01T11:11:25+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/005490/finance"
       }
     },
     "066570.KS": {
-      "price": 154400.0,
-      "quote_date": "2026-11-30",
+      "price": 154700.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 146100.0,
-      "change": 8300.0,
-      "change_pct": 5.681,
+      "previous_close": 154400.0,
+      "change": 300.0,
+      "change_pct": 0.1943,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 200500.0
-        },
         {
           "date": "2026-08-27",
           "close": 198300.0
@@ -10741,6 +10741,10 @@
         {
           "date": "2026-11-30",
           "close": 154400.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 154700.0
         }
       ],
       "high_52w": null,
@@ -10748,9 +10752,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 18.77,
-          "pb": 1.0,
-          "forward_pe": 12.75,
+          "pe": 21.12,
+          "pb": 1.12,
+          "forward_pe": 14.41,
           "eps": 7324.0,
           "bps": 137740.0,
           "roe": 0.042800000000000005,
@@ -10759,8 +10763,8 @@
           "net_income": 1220400000000.0,
           "operating_margin": 0.027784473026617445,
           "operating_income": 2478400000000.0,
-          "market_cap": 22396600000000.0,
-          "dividend_yield": 0.0098
+          "market_cap": 25198300000000.0,
+          "dividend_yield": 0.0087
         },
         "annual_income": [
           {
@@ -10783,23 +10787,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:29+00:00",
+        "updated_at": "2026-12-01T11:11:27+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/066570/finance"
       }
     },
     "352820.KS": {
-      "price": 190400.0,
-      "quote_date": "2026-11-30",
+      "price": 185400.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 189000.0,
-      "change": 1400.0,
-      "change_pct": 0.7407,
+      "previous_close": 190400.0,
+      "change": -5000.0,
+      "change_pct": -2.6261,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 179100.0
-        },
         {
           "date": "2026-08-27",
           "close": 178500.0
@@ -11055,6 +11055,10 @@
         {
           "date": "2026-11-30",
           "close": 190400.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 185400.0
         }
       ],
       "high_52w": null,
@@ -11063,8 +11067,8 @@
       "fundamentals": {
         "metrics": {
           "pe": null,
-          "pb": 2.46,
-          "forward_pe": 164.21,
+          "pb": 2.44,
+          "forward_pe": 177.93,
           "eps": -7655.0,
           "bps": 76033.0,
           "roe": -0.0733,
@@ -11073,8 +11077,8 @@
           "net_income": -254400000000.0,
           "operating_margin": 0.01860447564059021,
           "operating_income": 49300000000.0,
-          "market_cap": 8069600000000.0,
-          "dividend_yield": 0.0027
+          "market_cap": 7992000000000.0,
+          "dividend_yield": 0.0026
         },
         "annual_income": [
           {
@@ -11097,23 +11101,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:31+00:00",
+        "updated_at": "2026-12-01T11:11:29+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/352820/finance"
       }
     },
     "035900.KQ": {
-      "price": 51900.0,
-      "quote_date": "2026-11-30",
+      "price": 49150.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 50200.0,
-      "change": 1700.0,
-      "change_pct": 3.3865,
+      "previous_close": 51900.0,
+      "change": -2750.0,
+      "change_pct": -5.2987,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 40050.0
-        },
         {
           "date": "2026-08-27",
           "close": 39750.0
@@ -11369,6 +11369,10 @@
         {
           "date": "2026-11-30",
           "close": 51900.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 49150.0
         }
       ],
       "high_52w": null,
@@ -11376,9 +11380,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 16.39,
-          "pb": 2.43,
-          "forward_pe": 16.87,
+          "pe": 16.48,
+          "pb": 2.45,
+          "forward_pe": 16.99,
           "eps": 2983.0,
           "bps": 20091.0,
           "roe": 0.2921,
@@ -11387,8 +11391,8 @@
           "net_income": 160600000000.0,
           "operating_margin": 0.18883075799975665,
           "operating_income": 155200000000.0,
-          "market_cap": 1737500000000.0,
-          "dividend_yield": 0.0179
+          "market_cap": 1746400000000.0,
+          "dividend_yield": 0.0168
         },
         "annual_income": [
           {
@@ -11411,23 +11415,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:33+00:00",
+        "updated_at": "2026-12-01T11:11:31+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/035900/finance"
       }
     },
     "323410.KS": {
-      "price": 22750.0,
-      "quote_date": "2026-11-30",
+      "price": 23300.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 22400.0,
-      "change": 350.0,
-      "change_pct": 1.5625,
+      "previous_close": 22750.0,
+      "change": 550.0,
+      "change_pct": 2.4176,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 21500.0
-        },
         {
           "date": "2026-08-27",
           "close": 21600.0
@@ -11683,6 +11683,10 @@
         {
           "date": "2026-11-30",
           "close": 22750.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 23300.0
         }
       ],
       "high_52w": null,
@@ -11690,9 +11694,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 19.35,
-          "pb": 1.58,
-          "forward_pe": 17.47,
+          "pe": 20.4,
+          "pb": 1.66,
+          "forward_pe": 18.42,
           "eps": 1142.0,
           "bps": 14009.0,
           "roe": 0.0723,
@@ -11701,8 +11705,8 @@
           "net_income": 480300000000.0,
           "operating_margin": 0.2104137640540453,
           "operating_income": 649400000000.0,
-          "market_cap": 10544400000000.0,
-          "dividend_yield": 0.0208
+          "market_cap": 11116900000000.0,
+          "dividend_yield": 0.0204
         },
         "annual_income": [
           {
@@ -11725,23 +11729,19 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-11-26T04:21:34+00:00",
+        "updated_at": "2026-12-01T11:11:32+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/323410/finance"
       }
     },
     "069500.KS": {
-      "price": 81665.0,
-      "quote_date": "2026-11-30",
+      "price": 83095.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 76705.0,
-      "change": 4960.0,
-      "change_pct": 6.4663,
+      "previous_close": 81665.0,
+      "change": 1430.0,
+      "change_pct": 1.7511,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 107557.0
-        },
         {
           "date": "2026-08-27",
           "close": 108980.0
@@ -11997,6 +11997,10 @@
         {
           "date": "2026-11-30",
           "close": 81665.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 83095.0
         }
       ],
       "high_52w": null,
@@ -12005,17 +12009,13 @@
       "fundamentals": null
     },
     "360750.KS": {
-      "price": 24185.0,
-      "quote_date": "2026-11-30",
+      "price": 24130.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 24265.0,
-      "change": -80.0,
-      "change_pct": -0.3297,
+      "previous_close": 24185.0,
+      "change": -55.0,
+      "change_pct": -0.2274,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 26273.0
-        },
         {
           "date": "2026-08-27",
           "close": 26303.0
@@ -12271,6 +12271,10 @@
         {
           "date": "2026-11-30",
           "close": 24185.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 24130.0
         }
       ],
       "high_52w": null,
@@ -12279,17 +12283,13 @@
       "fundamentals": null
     },
     "379800.KS": {
-      "price": 21915.0,
-      "quote_date": "2026-11-30",
+      "price": 21880.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 21990.0,
-      "change": -75.0,
-      "change_pct": -0.3411,
+      "previous_close": 21915.0,
+      "change": -35.0,
+      "change_pct": -0.1597,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 23802.0
-        },
         {
           "date": "2026-08-27",
           "close": 23846.0
@@ -12545,6 +12545,10 @@
         {
           "date": "2026-11-30",
           "close": 21915.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 21880.0
         }
       ],
       "high_52w": null,
@@ -12553,17 +12557,13 @@
       "fundamentals": null
     },
     "133690.KS": {
-      "price": 158870.0,
-      "quote_date": "2026-11-30",
+      "price": 158430.0,
+      "quote_date": "2026-12-01",
       "currency": "KRW",
-      "previous_close": 158625.0,
-      "change": 245.0,
-      "change_pct": 0.1545,
+      "previous_close": 158870.0,
+      "change": -440.0,
+      "change_pct": -0.277,
       "history": [
-        {
-          "date": "2026-08-26",
-          "close": 178407.0
-        },
         {
           "date": "2026-08-27",
           "close": 179365.0
@@ -12819,6 +12819,10 @@
         {
           "date": "2026-11-30",
           "close": 158870.0
+        },
+        {
+          "date": "2026-12-01",
+          "close": 158430.0
         }
       ],
       "high_52w": null,
