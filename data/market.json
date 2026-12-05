@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T18:19:44+00:00",
+  "updated_at": "2026-12-05T03:48:17+00:00",
   "fear_greed": {
-    "score": 40.17,
+    "score": 39.83,
     "rating": "fear",
-    "timestamp": "2026-12-04T18:13:02+00:00",
+    "timestamp": "2026-12-04T23:59:54+00:00",
     "previous_close": 47.11,
     "previous_1_week": 29.46,
     "previous_1_month": 34.17,
@@ -14,7 +14,7 @@
         "rating": "extreme fear"
       },
       "stock_price_strength": {
-        "score": 32.4,
+        "score": 32.2,
         "rating": "fear"
       },
       "stock_price_breadth": {
@@ -22,11 +22,11 @@
         "rating": "greed"
       },
       "put_call_options": {
-        "score": 53.4,
+        "score": 50.2,
         "rating": "neutral"
       },
       "junk_bond_demand": {
-        "score": 23.0,
+        "score": 24.4,
         "rating": "extreme fear"
       },
       "market_volatility_vix": {
@@ -34,15 +34,11 @@
         "rating": "neutral"
       },
       "safe_haven_demand": {
-        "score": 55.4,
+        "score": 55.2,
         "rating": "greed"
       }
     },
     "history": [
-      {
-        "date": "2025-12-04",
-        "score": 36.03
-      },
       {
         "date": "2025-12-05",
         "score": 38.14
@@ -1045,15 +1041,15 @@
       },
       {
         "date": "2026-12-04",
-        "score": 40.17
+        "score": 39.83
       }
     ],
     "source_url": "https://edition.cnn.com/markets/fear-and-greed",
     "source_note": "CNN USA Fear & Greed. KOSPI-specific index not provided."
   },
   "fx": {
-    "rate": 1321.13,
-    "quote_date": "2026-12-04",
+    "rate": 1320.88,
+    "quote_date": "2026-12-05",
     "source": "Frankfurter central-bank reference rates (not broker FX)"
   },
   "indices": {},
