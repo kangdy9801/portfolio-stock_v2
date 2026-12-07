@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:48:17+00:00",
+  "updated_at": "2026-12-07T03:47:09+00:00",
   "fear_greed": {
     "score": 39.83,
     "rating": "fear",
@@ -39,10 +39,6 @@
       }
     },
     "history": [
-      {
-        "date": "2025-12-05",
-        "score": 38.14
-      },
       {
         "date": "2025-12-08",
         "score": 40.77
@@ -1048,8 +1044,8 @@
     "source_note": "CNN USA Fear & Greed. KOSPI-specific index not provided."
   },
   "fx": {
-    "rate": 1320.88,
-    "quote_date": "2026-12-05",
+    "rate": 1320.73,
+    "quote_date": "2026-12-07",
     "source": "Frankfurter central-bank reference rates (not broker FX)"
   },
   "indices": {},
@@ -1328,9 +1324,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 6.12,
-          "pb": 2.1,
-          "forward_pe": 4.28,
+          "pe": 5.92,
+          "pb": 2.03,
+          "forward_pe": 4.14,
           "eps": 31809.0,
           "bps": 92903.0,
           "roe": 0.1085,
@@ -1339,8 +1335,8 @@
           "net_income": 45206800000000.0,
           "operating_margin": 0.13069642952957367,
           "operating_income": 43601100000000.0,
-          "market_cap": 1138855100000000.0,
-          "dividend_yield": 0.030899999999999997
+          "market_cap": 1100269600000000.0,
+          "dividend_yield": 0.0313
         },
         "annual_income": [
           {
@@ -1363,7 +1359,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:35+00:00",
+        "updated_at": "2026-12-07T03:47:11+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/005930/finance"
       }
@@ -1642,9 +1638,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 4.92,
-          "pb": 2.96,
-          "forward_pe": 3.63,
+          "pe": 4.75,
+          "pb": 2.87,
+          "forward_pe": 3.51,
           "eps": 261625.0,
           "bps": 433826.0,
           "roe": 0.4415,
@@ -1653,8 +1649,8 @@
           "net_income": 42947900000000.0,
           "operating_margin": 0.48592798314301977,
           "operating_income": 47206300000000.0,
-          "market_cap": 908943600000000.0,
-          "dividend_yield": 0.0183
+          "market_cap": 878551300000000.0,
+          "dividend_yield": 0.0181
         },
         "annual_income": [
           {
@@ -1677,7 +1673,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:37+00:00",
+        "updated_at": "2026-12-07T03:47:13+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/000660/finance"
       }
@@ -1956,9 +1952,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 11.76,
-          "pb": 1.33,
-          "forward_pe": 9.84,
+          "pe": 11.53,
+          "pb": 1.31,
+          "forward_pe": 9.65,
           "eps": 6511.0,
           "bps": 57528.0,
           "roe": 0.1252,
@@ -1967,7 +1963,7 @@
           "net_income": 252600000000.0,
           "operating_margin": 0.19846836530203263,
           "operating_income": 277300000000.0,
-          "market_cap": 3332500000000.0,
+          "market_cap": 3267200000000.0,
           "dividend_yield": 0.0108
         },
         "annual_income": [
@@ -1991,7 +1987,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:39+00:00",
+        "updated_at": "2026-12-07T03:47:15+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/000990/finance"
       }
@@ -2270,8 +2266,8 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 87.59,
-          "pb": 21.33,
+          "pe": 83.96,
+          "pb": 20.45,
           "forward_pe": null,
           "eps": 2007.0,
           "bps": 8240.0,
@@ -2281,8 +2277,8 @@
           "net_income": 214000000000.0,
           "operating_margin": 0.4359285590428299,
           "operating_income": 251400000000.0,
-          "market_cap": 16755900000000.0,
-          "dividend_yield": 0.0048
+          "market_cap": 16060100000000.0,
+          "dividend_yield": 0.004699999999999999
         },
         "annual_income": [
           {
@@ -2305,7 +2301,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:41+00:00",
+        "updated_at": "2026-12-07T03:47:17+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/042700/finance"
       }
@@ -2584,9 +2580,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 15.21,
-          "pb": 0.9,
-          "forward_pe": 14.34,
+          "pe": 14.97,
+          "pb": 0.88,
+          "forward_pe": 14.11,
           "eps": 10869.0,
           "bps": 183891.0,
           "roe": 0.0736,
@@ -2595,8 +2591,8 @@
           "net_income": 1818700000000.0,
           "operating_margin": 0.1834732031574574,
           "operating_income": 2208100000000.0,
-          "market_cap": 26230600000000.0,
-          "dividend_yield": 0.016
+          "market_cap": 25818000000000.0,
+          "dividend_yield": 0.016200000000000003
         },
         "annual_income": [
           {
@@ -2619,7 +2615,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:42+00:00",
+        "updated_at": "2026-12-07T03:47:18+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/035420/finance"
       }
@@ -2898,9 +2894,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 35.99,
+          "pe": 35.93,
           "pb": 1.16,
-          "forward_pe": 26.66,
+          "forward_pe": 26.61,
           "eps": 860.0,
           "bps": 26712.0,
           "roe": 0.045899999999999996,
@@ -2909,8 +2905,8 @@
           "net_income": 518000000000.0,
           "operating_margin": 0.09038041263844131,
           "operating_income": 732000000000.0,
-          "market_cap": 13710900000000.0,
-          "dividend_yield": 0.0024
+          "market_cap": 13688700000000.0,
+          "dividend_yield": 0.0025
         },
         "annual_income": [
           {
@@ -2933,7 +2929,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:44+00:00",
+        "updated_at": "2026-12-07T03:47:20+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/035720/finance"
       }
@@ -3212,9 +3208,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 9.82,
-          "pb": 0.63,
-          "forward_pe": 8.55,
+          "pe": 9.43,
+          "pb": 0.61,
+          "forward_pe": 8.21,
           "eps": 28621.0,
           "bps": 443872.0,
           "roe": 0.08410000000000001,
@@ -3223,8 +3219,8 @@
           "net_income": 10364800000000.0,
           "operating_margin": 0.06157112982505121,
           "operating_income": 11467900000000.0,
-          "market_cap": 57174100000000.0,
-          "dividend_yield": 0.0355
+          "market_cap": 54936000000000.0,
+          "dividend_yield": 0.0371
         },
         "annual_income": [
           {
@@ -3247,7 +3243,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:46+00:00",
+        "updated_at": "2026-12-07T03:47:22+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/005380/finance"
       }
@@ -3526,9 +3522,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 5.58,
-          "pb": 0.62,
-          "forward_pe": 5.55,
+          "pe": 5.68,
+          "pb": 0.63,
+          "forward_pe": 5.65,
           "eps": 17708.0,
           "bps": 160222.0,
           "roe": 0.1292,
@@ -3537,8 +3533,8 @@
           "net_income": 7554200000000.0,
           "operating_margin": 0.07953415471579425,
           "operating_income": 9078100000000.0,
-          "market_cap": 38572800000000.0,
-          "dividend_yield": 0.0687
+          "market_cap": 39275500000000.0,
+          "dividend_yield": 0.0695
         },
         "annual_income": [
           {
@@ -3561,7 +3557,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:48+00:00",
+        "updated_at": "2026-12-07T03:47:24+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/000270/finance"
       }
@@ -3840,9 +3836,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 9.46,
-          "pb": 0.61,
-          "forward_pe": 8.56,
+          "pe": 9.52,
+          "pb": 0.62,
+          "forward_pe": 8.62,
           "eps": 36399.0,
           "bps": 560786.0,
           "roe": 0.0768,
@@ -3851,8 +3847,8 @@
           "net_income": 3664700000000.0,
           "operating_margin": 0.05493462656725258,
           "operating_income": 3357500000000.0,
-          "market_cap": 30943200000000.0,
-          "dividend_yield": 0.0182
+          "market_cap": 31122800000000.0,
+          "dividend_yield": 0.0189
         },
         "annual_income": [
           {
@@ -3875,7 +3871,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:49+00:00",
+        "updated_at": "2026-12-07T03:47:26+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/012330/finance"
       }
@@ -4155,7 +4151,7 @@
       "fundamentals": {
         "metrics": {
           "pe": null,
-          "pb": 4.03,
+          "pb": 3.77,
           "forward_pe": null,
           "eps": -10307.0,
           "bps": 80543.0,
@@ -4165,7 +4161,7 @@
           "net_income": 80800000000.0,
           "operating_margin": 0.056865130661800115,
           "operating_income": 1346100000000.0,
-          "market_cap": 75933000000000.0,
+          "market_cap": 71019000000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -4189,7 +4185,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:51+00:00",
+        "updated_at": "2026-12-07T03:47:27+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/373220/finance"
       }
@@ -4468,9 +4464,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 66.85,
-          "pb": 1.65,
-          "forward_pe": 46.04,
+          "pe": 62.12,
+          "pb": 1.53,
+          "forward_pe": 42.78,
           "eps": 7180.0,
           "bps": 291198.0,
           "roe": -0.0315,
@@ -4479,7 +4475,7 @@
           "net_income": -584900000000.0,
           "operating_margin": -0.1298288195255791,
           "operating_income": -1722400000000.0,
-          "market_cap": 38681100000000.0,
+          "market_cap": 35941100000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -4503,7 +4499,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:53+00:00",
+        "updated_at": "2026-12-07T03:47:29+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/006400/finance"
       }
@@ -4793,8 +4789,8 @@
           "net_income": -977100000000.0,
           "operating_margin": 0.025709632893699843,
           "operating_income": 1180900000000.0,
-          "market_cap": 15953900000000.0,
-          "dividend_yield": 0.009000000000000001
+          "market_cap": 16130300000000.0,
+          "dividend_yield": 0.0091
         },
         "annual_income": [
           {
@@ -4817,7 +4813,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:55+00:00",
+        "updated_at": "2026-12-07T03:47:30+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/051910/finance"
       }
@@ -5096,8 +5092,8 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 851.35,
-          "pb": 5.79,
+          "pe": 787.39,
+          "pb": 5.35,
           "forward_pe": null,
           "eps": 111.0,
           "bps": 16325.0,
@@ -5107,7 +5103,7 @@
           "net_income": 91600000000.0,
           "operating_margin": 0.05660451888133986,
           "operating_income": 143300000000.0,
-          "market_cap": 10180600000000.0,
+          "market_cap": 9415700000000.0,
           "dividend_yield": 0.0011
         },
         "annual_income": [
@@ -5131,7 +5127,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:56+00:00",
+        "updated_at": "2026-12-07T03:47:32+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/247540/finance"
       }
@@ -5411,7 +5407,7 @@
       "fundamentals": {
         "metrics": {
           "pe": null,
-          "pb": 4.64,
+          "pb": 4.31,
           "forward_pe": null,
           "eps": -103.0,
           "bps": 16180.0,
@@ -5421,8 +5417,8 @@
           "net_income": -105500000000.0,
           "operating_margin": 0.06264283621447407,
           "operating_income": 213800000000.0,
-          "market_cap": 10196800000000.0,
-          "dividend_yield": 0.002
+          "market_cap": 9477200000000.0,
+          "dividend_yield": 0.0021
         },
         "annual_income": [
           {
@@ -5445,7 +5441,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:10:58+00:00",
+        "updated_at": "2026-12-07T03:47:34+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/086520/finance"
       }
@@ -5724,10 +5720,10 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 35.52,
-          "pb": 7.01,
-          "forward_pe": 33.23,
-          "eps": 36792.0,
+          "pe": 47.47,
+          "pb": 7.13,
+          "forward_pe": 33.78,
+          "eps": 27994.0,
           "bps": 186350.0,
           "roe": 0.19440000000000002,
           "profit_margin": 0.3915734035549704,
@@ -5735,7 +5731,7 @@
           "net_income": 1784400000000.0,
           "operating_margin": 0.4540706605222734,
           "operating_income": 2069200000000.0,
-          "market_cap": 63469200000000.0,
+          "market_cap": 64537500000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -5759,7 +5755,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:00+00:00",
+        "updated_at": "2026-12-07T03:47:35+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/207940/finance"
       }
@@ -6038,9 +6034,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 39.95,
-          "pb": 2.92,
-          "forward_pe": 37.04,
+          "pe": 38.96,
+          "pb": 2.84,
+          "forward_pe": 36.47,
           "eps": 5557.0,
           "bps": 76110.0,
           "roe": 0.0594,
@@ -6049,8 +6045,8 @@
           "net_income": 1031500000000.0,
           "operating_margin": 0.28072072072072074,
           "operating_income": 1168500000000.0,
-          "market_cap": 51532700000000.0,
-          "dividend_yield": 0.0032
+          "market_cap": 50256000000000.0,
+          "dividend_yield": 0.0033
         },
         "annual_income": [
           {
@@ -6073,7 +6069,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:01+00:00",
+        "updated_at": "2026-12-07T03:47:37+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/068270/finance"
       }
@@ -6352,9 +6348,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 27.97,
-          "pb": 2.55,
-          "forward_pe": 40.95,
+          "pe": 26.46,
+          "pb": 2.41,
+          "forward_pe": 38.73,
           "eps": 2910.0,
           "bps": 31973.0,
           "roe": 0.08810000000000001,
@@ -6363,8 +6359,8 @@
           "net_income": 185300000000.0,
           "operating_margin": 0.04774535809018567,
           "operating_income": 104400000000.0,
-          "market_cap": 5992300000000.0,
-          "dividend_yield": 0.0073
+          "market_cap": 5668400000000.0,
+          "dividend_yield": 0.0078000000000000005
         },
         "annual_income": [
           {
@@ -6387,7 +6383,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:03+00:00",
+        "updated_at": "2026-12-07T03:47:38+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/000100/finance"
       }
@@ -6666,19 +6662,19 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 9.02,
-          "pb": 0.88,
-          "forward_pe": 8.16,
-          "eps": 16744.0,
-          "bps": 172316.0,
+          "pe": 8.66,
+          "pb": 0.86,
+          "forward_pe": 8.07,
+          "eps": 17248.0,
+          "bps": 174382.0,
           "roe": 0.0998,
           "profit_margin": 0.07190261809882224,
           "revenue": 81230700000000.0,
           "net_income": 5840700000000.0,
           "operating_margin": 0.10485813861015601,
           "operating_income": 8517700000000.0,
-          "market_cap": 53557800000000.0,
-          "dividend_yield": 0.0349
+          "market_cap": 52990300000000.0,
+          "dividend_yield": 0.034
         },
         "annual_income": [
           {
@@ -6701,7 +6697,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:04+00:00",
+        "updated_at": "2026-12-07T03:47:40+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/105560/finance"
       }
@@ -6980,19 +6976,19 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 7.85,
+          "pe": 7.69,
           "pb": 0.69,
-          "forward_pe": 7.13,
-          "eps": 11174.0,
-          "bps": 128024.0,
+          "forward_pe": 7.25,
+          "eps": 11602.0,
+          "bps": 128705.0,
           "roe": 0.0872,
           "profit_margin": 0.07860764973253764,
           "revenue": 64682000000000.0,
           "net_income": 5084500000000.0,
           "operating_margin": 0.10858353173989672,
           "operating_income": 7023400000000.0,
-          "market_cap": 40597400000000.0,
-          "dividend_yield": 0.0363
+          "market_cap": 41291700000000.0,
+          "dividend_yield": 0.0356
         },
         "annual_income": [
           {
@@ -7015,7 +7011,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:06+00:00",
+        "updated_at": "2026-12-07T03:47:42+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/055550/finance"
       }
@@ -7294,19 +7290,19 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 8.25,
-          "pb": 0.69,
-          "forward_pe": 7.6,
-          "eps": 14731.0,
-          "bps": 175497.0,
+          "pe": 8.1,
+          "pb": 0.71,
+          "forward_pe": 7.68,
+          "eps": 15189.0,
+          "bps": 172601.0,
           "roe": 0.0917,
           "profit_margin": 0.05854930696975499,
           "revenue": 68943600000000.0,
           "net_income": 4036600000000.0,
           "operating_margin": 0.07761271532092899,
           "operating_income": 5350900000000.0,
-          "market_cap": 32720600000000.0,
-          "dividend_yield": 0.0407
+          "market_cap": 33097400000000.0,
+          "dividend_yield": 0.039
         },
         "annual_income": [
           {
@@ -7329,7 +7325,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:08+00:00",
+        "updated_at": "2026-12-07T03:47:43+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/086790/finance"
       }
@@ -7608,19 +7604,19 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 7.26,
-          "pb": 0.59,
-          "forward_pe": 7.07,
-          "eps": 4324.0,
-          "bps": 53410.0,
+          "pe": 7.82,
+          "pb": 0.6,
+          "forward_pe": 7.17,
+          "eps": 4071.0,
+          "bps": 53398.0,
           "roe": 0.0891,
           "profit_margin": 0.077680488297985,
           "revenue": 41548400000000.0,
           "net_income": 3227500000000.0,
           "operating_margin": 0.08844624582414726,
           "operating_income": 3674800000000.0,
-          "market_cap": 23133300000000.0,
-          "dividend_yield": 0.0455
+          "market_cap": 23464800000000.0,
+          "dividend_yield": 0.0451
         },
         "annual_income": [
           {
@@ -7643,7 +7639,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:10+00:00",
+        "updated_at": "2026-12-07T03:47:45+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/316140/finance"
       }
@@ -7922,9 +7918,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 10.98,
-          "pb": 0.93,
-          "forward_pe": 10.17,
+          "pe": 11.92,
+          "pb": 1.01,
+          "forward_pe": 11.04,
           "eps": 6140.0,
           "bps": 72475.0,
           "roe": 0.0333,
@@ -7933,7 +7929,7 @@
           "net_income": 375100000000.0,
           "operating_margin": 0.0627631702067933,
           "operating_income": 1073200000000.0,
-          "market_cap": 14476800000000.0,
+          "market_cap": 15722600000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -7957,7 +7953,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:12+00:00",
+        "updated_at": "2026-12-07T03:47:47+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/017670/finance"
       }
@@ -8236,9 +8232,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 9.02,
-          "pb": 0.57,
-          "forward_pe": 7.97,
+          "pe": 9.34,
+          "pb": 0.59,
+          "forward_pe": 8.25,
           "eps": 4862.0,
           "bps": 77504.0,
           "roe": 0.10220000000000001,
@@ -8247,8 +8243,8 @@
           "net_income": 1836800000000.0,
           "operating_margin": 0.08741971803060451,
           "operating_income": 2469100000000.0,
-          "market_cap": 11051200000000.0,
-          "dividend_yield": 0.0546
+          "market_cap": 11441800000000.0,
+          "dividend_yield": 0.0541
         },
         "annual_income": [
           {
@@ -8271,7 +8267,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:14+00:00",
+        "updated_at": "2026-12-07T03:47:48+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/030200/finance"
       }
@@ -8550,9 +8546,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 3.5,
-          "pb": 0.34,
-          "forward_pe": 5.94,
+          "pe": 3.41,
+          "pb": 0.33,
+          "forward_pe": 5.8,
           "eps": 7666.0,
           "bps": 78770.0,
           "roe": 0.19399999999999998,
@@ -8561,8 +8557,8 @@
           "net_income": 8666700000000.0,
           "operating_margin": 0.13846553346888463,
           "operating_income": 13490600000000.0,
-          "market_cap": 17204600000000.0,
-          "dividend_yield": 0.0579
+          "market_cap": 16787400000000.0,
+          "dividend_yield": 0.0605
         },
         "annual_income": [
           {
@@ -8585,7 +8581,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:15+00:00",
+        "updated_at": "2026-12-07T03:47:50+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/015760/finance"
       }
@@ -8864,9 +8860,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 145.13,
-          "pb": 4.22,
-          "forward_pe": 114.69,
+          "pe": 146.9,
+          "pb": 4.28,
+          "forward_pe": 116.08,
           "eps": 339.0,
           "bps": 11648.0,
           "roe": 0.0111,
@@ -8875,7 +8871,7 @@
           "net_income": 205200000000.0,
           "operating_margin": 0.04471242063794488,
           "operating_income": 762700000000.0,
-          "market_cap": 31515600000000.0,
+          "market_cap": 31899900000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -8899,7 +8895,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:17+00:00",
+        "updated_at": "2026-12-07T03:47:51+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/034020/finance"
       }
@@ -9178,9 +9174,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 4.99,
-          "pb": 1.15,
-          "forward_pe": 4.58,
+          "pe": 5.24,
+          "pb": 1.21,
+          "forward_pe": 4.8,
           "eps": 48585.0,
           "bps": 210579.0,
           "roe": 0.1778,
@@ -9189,8 +9185,8 @@
           "net_income": 2928400000000.0,
           "operating_margin": 0.1304404473962022,
           "operating_income": 3904500000000.0,
-          "market_cap": 17162500000000.0,
-          "dividend_yield": 0.0654
+          "market_cap": 18011800000000.0,
+          "dividend_yield": 0.0643
         },
         "annual_income": [
           {
@@ -9213,7 +9209,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:19+00:00",
+        "updated_at": "2026-12-07T03:47:53+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/009540/finance"
       }
@@ -9492,9 +9488,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 16.11,
-          "pb": 3.35,
-          "forward_pe": 13.17,
+          "pe": 15.32,
+          "pb": 3.18,
+          "forward_pe": 12.53,
           "eps": 1016.0,
           "bps": 4893.0,
           "roe": 0.1373,
@@ -9503,7 +9499,7 @@
           "net_income": 535800000000.0,
           "operating_margin": 0.08095774647887324,
           "operating_income": 862200000000.0,
-          "market_cap": 14405600000000.0,
+          "market_cap": 13701600000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -9527,7 +9523,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:20+00:00",
+        "updated_at": "2026-12-07T03:47:55+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/010140/finance"
       }
@@ -9806,9 +9802,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 7.65,
-          "pb": 2.01,
-          "forward_pe": 8.79,
+          "pe": 7.81,
+          "pb": 2.05,
+          "forward_pe": 8.97,
           "eps": 6364.0,
           "bps": 24248.0,
           "roe": 0.2259,
@@ -9817,7 +9813,7 @@
           "net_income": 1245900000000.0,
           "operating_margin": 0.09133648844213244,
           "operating_income": 1167600000000.0,
-          "market_cap": 14922300000000.0,
+          "market_cap": 15228700000000.0,
           "dividend_yield": null
         },
         "annual_income": [
@@ -9841,7 +9837,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:22+00:00",
+        "updated_at": "2026-12-07T03:47:56+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/042660/finance"
       }
@@ -10120,9 +10116,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 24.4,
-          "pb": 3.2,
-          "forward_pe": 21.75,
+          "pe": 25.14,
+          "pb": 3.29,
+          "forward_pe": 22.58,
           "eps": 28364.0,
           "bps": 216471.0,
           "roe": 0.19140000000000001,
@@ -10131,8 +10127,8 @@
           "net_income": 2202000000000.0,
           "operating_margin": 0.11569155410086544,
           "operating_income": 3089300000000.0,
-          "market_cap": 35681900000000.0,
-          "dividend_yield": 0.0103
+          "market_cap": 36764700000000.0,
+          "dividend_yield": 0.0097
         },
         "annual_income": [
           {
@@ -10155,7 +10151,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:24+00:00",
+        "updated_at": "2026-12-07T03:47:58+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/012450/finance"
       }
@@ -10434,9 +10430,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 18.03,
-          "pb": 0.35,
-          "forward_pe": 12.36,
+          "pe": 18.51,
+          "pb": 0.36,
+          "forward_pe": 12.73,
           "eps": 14587.0,
           "bps": 742630.0,
           "roe": 0.0118,
@@ -10445,8 +10441,8 @@
           "net_income": 504400000000.0,
           "operating_margin": 0.026443340970172906,
           "operating_income": 1827100000000.0,
-          "market_cap": 20840500000000.0,
-          "dividend_yield": 0.032799999999999996
+          "market_cap": 21395200000000.0,
+          "dividend_yield": 0.0326
         },
         "annual_income": [
           {
@@ -10469,7 +10465,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:25+00:00",
+        "updated_at": "2026-12-07T03:47:59+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/005490/finance"
       }
@@ -10748,9 +10744,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 21.12,
-          "pb": 1.12,
-          "forward_pe": 14.41,
+          "pe": 20.92,
+          "pb": 1.11,
+          "forward_pe": 14.3,
           "eps": 7324.0,
           "bps": 137740.0,
           "roe": 0.042800000000000005,
@@ -10759,8 +10755,8 @@
           "net_income": 1220400000000.0,
           "operating_margin": 0.027784473026617445,
           "operating_income": 2478400000000.0,
-          "market_cap": 25198300000000.0,
-          "dividend_yield": 0.0087
+          "market_cap": 24953900000000.0,
+          "dividend_yield": 0.0089
         },
         "annual_income": [
           {
@@ -10783,7 +10779,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:27+00:00",
+        "updated_at": "2026-12-07T03:48:01+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/066570/finance"
       }
@@ -11063,8 +11059,8 @@
       "fundamentals": {
         "metrics": {
           "pe": null,
-          "pb": 2.44,
-          "forward_pe": 177.93,
+          "pb": 2.28,
+          "forward_pe": 166.6,
           "eps": -7655.0,
           "bps": 76033.0,
           "roe": -0.0733,
@@ -11073,8 +11069,8 @@
           "net_income": -254400000000.0,
           "operating_margin": 0.01860447564059021,
           "operating_income": 49300000000.0,
-          "market_cap": 7992000000000.0,
-          "dividend_yield": 0.0026
+          "market_cap": 7483300000000.0,
+          "dividend_yield": 0.0028000000000000004
         },
         "annual_income": [
           {
@@ -11097,7 +11093,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:29+00:00",
+        "updated_at": "2026-12-07T03:48:03+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/352820/finance"
       }
@@ -11376,9 +11372,9 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 16.48,
-          "pb": 2.45,
-          "forward_pe": 16.99,
+          "pe": 16.16,
+          "pb": 2.4,
+          "forward_pe": 16.66,
           "eps": 2983.0,
           "bps": 20091.0,
           "roe": 0.2921,
@@ -11387,8 +11383,8 @@
           "net_income": 160600000000.0,
           "operating_margin": 0.18883075799975665,
           "operating_income": 155200000000.0,
-          "market_cap": 1746400000000.0,
-          "dividend_yield": 0.0168
+          "market_cap": 1712700000000.0,
+          "dividend_yield": 0.0184
         },
         "annual_income": [
           {
@@ -11411,7 +11407,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:31+00:00",
+        "updated_at": "2026-12-07T03:48:04+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/035900/finance"
       }
@@ -11690,19 +11686,19 @@
       "source": "Naver Finance daily chart (unofficial)",
       "fundamentals": {
         "metrics": {
-          "pe": 20.4,
-          "pb": 1.66,
-          "forward_pe": 18.42,
-          "eps": 1142.0,
-          "bps": 14009.0,
+          "pe": 19.0,
+          "pb": 1.62,
+          "forward_pe": 18.1,
+          "eps": 1205.0,
+          "bps": 14172.0,
           "roe": 0.0723,
           "profit_margin": 0.15562323818164145,
           "revenue": 3086300000000.0,
           "net_income": 480300000000.0,
           "operating_margin": 0.2104137640540453,
           "operating_income": 649400000000.0,
-          "market_cap": 11116900000000.0,
-          "dividend_yield": 0.0204
+          "market_cap": 10926100000000.0,
+          "dividend_yield": 0.0203
         },
         "annual_income": [
           {
@@ -11725,7 +11721,7 @@
           }
         ],
         "financial_period": "2025",
-        "updated_at": "2026-12-01T11:11:32+00:00",
+        "updated_at": "2026-12-07T03:48:06+00:00",
         "source": "Naver Finance mobile JSON (unofficial)",
         "source_url": "https://m.stock.naver.com/domestic/stock/323410/finance"
       }
