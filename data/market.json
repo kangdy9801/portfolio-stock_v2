@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T02:52:27+00:00",
+  "updated_at": "2026-12-11T11:46:29+00:00",
   "fear_greed": {
-    "score": 24.11,
+    "score": 24.09,
     "rating": "extreme fear",
-    "timestamp": "2026-12-10T23:59:49+00:00",
-    "previous_close": 28.83,
-    "previous_1_week": 41.94,
-    "previous_1_month": 37.37,
-    "previous_1_year": 36.37,
+    "timestamp": "2026-12-11T11:27:46+00:00",
+    "previous_close": 24.11,
+    "previous_1_week": 33.66,
+    "previous_1_month": 35.94,
+    "previous_1_year": 43.74,
     "indicators": {
       "market_momentum_sp500": {
         "score": 1.6,
@@ -26,7 +26,7 @@
         "rating": "extreme fear"
       },
       "junk_bond_demand": {
-        "score": 5.6,
+        "score": 5.4,
         "rating": "extreme fear"
       },
       "market_volatility_vix": {
@@ -1041,31 +1041,31 @@
       },
       {
         "date": "2026-12-10",
-        "score": 24.11
+        "score": 24.09
+      },
+      {
+        "date": "2026-12-11",
+        "score": 24.09
       }
     ],
     "source_url": "https://edition.cnn.com/markets/fear-and-greed",
     "source_note": "CNN USA Fear & Greed. KOSPI-specific index not provided."
   },
   "fx": {
-    "rate": 1321.25,
+    "rate": 1322.97,
     "quote_date": "2026-12-11",
     "source": "Frankfurter central-bank reference rates (not broker FX)"
   },
   "indices": {},
   "stocks": {
     "005930.KS": {
-      "price": 186700.0,
-      "quote_date": "2026-12-10",
+      "price": 179500.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 182400.0,
-      "change": 4300.0,
-      "change_pct": 2.3575,
+      "previous_close": 186700.0,
+      "change": -7200.0,
+      "change_pct": -3.8565,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 270000.0
-        },
         {
           "date": "2026-09-08",
           "close": 269500.0
@@ -1321,6 +1321,10 @@
         {
           "date": "2026-12-10",
           "close": 186700.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 179500.0
         }
       ],
       "high_52w": null,
@@ -1369,17 +1373,13 @@
       }
     },
     "000660.KS": {
-      "price": 1253000.0,
-      "quote_date": "2026-12-10",
+      "price": 1194000.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 1232000.0,
-      "change": 21000.0,
-      "change_pct": 1.7045,
+      "previous_close": 1253000.0,
+      "change": -59000.0,
+      "change_pct": -4.7087,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 1783000.0
-        },
         {
           "date": "2026-09-08",
           "close": 1793000.0
@@ -1635,6 +1635,10 @@
         {
           "date": "2026-12-10",
           "close": 1253000.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 1194000.0
         }
       ],
       "high_52w": null,
@@ -1683,17 +1687,13 @@
       }
     },
     "000990.KS": {
-      "price": 79900.0,
-      "quote_date": "2026-12-10",
+      "price": 76600.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 76600.0,
-      "change": 3300.0,
-      "change_pct": 4.3081,
+      "previous_close": 79900.0,
+      "change": -3300.0,
+      "change_pct": -4.1302,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 100800.0
-        },
         {
           "date": "2026-09-08",
           "close": 103400.0
@@ -1949,6 +1949,10 @@
         {
           "date": "2026-12-10",
           "close": 79900.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 76600.0
         }
       ],
       "high_52w": null,
@@ -1997,17 +2001,13 @@
       }
     },
     "042700.KS": {
-      "price": 169300.0,
-      "quote_date": "2026-12-10",
+      "price": 160800.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 170600.0,
-      "change": -1300.0,
-      "change_pct": -0.762,
+      "previous_close": 169300.0,
+      "change": -8500.0,
+      "change_pct": -5.0207,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 240500.0
-        },
         {
           "date": "2026-09-08",
           "close": 244500.0
@@ -2263,6 +2263,10 @@
         {
           "date": "2026-12-10",
           "close": 169300.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 160800.0
         }
       ],
       "high_52w": null,
@@ -2311,17 +2315,13 @@
       }
     },
     "035420.KS": {
-      "price": 164800.0,
-      "quote_date": "2026-12-10",
+      "price": 160300.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 163500.0,
-      "change": 1300.0,
-      "change_pct": 0.7951,
+      "previous_close": 164800.0,
+      "change": -4500.0,
+      "change_pct": -2.7306,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 218000.0
-        },
         {
           "date": "2026-09-08",
           "close": 214500.0
@@ -2577,6 +2577,10 @@
         {
           "date": "2026-12-10",
           "close": 164800.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 160300.0
         }
       ],
       "high_52w": null,
@@ -2625,17 +2629,13 @@
       }
     },
     "035720.KS": {
-      "price": 31900.0,
-      "quote_date": "2026-12-10",
+      "price": 30700.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 31100.0,
-      "change": 800.0,
-      "change_pct": 2.5723,
+      "previous_close": 31900.0,
+      "change": -1200.0,
+      "change_pct": -3.7618,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 36550.0
-        },
         {
           "date": "2026-09-08",
           "close": 35400.0
@@ -2891,6 +2891,10 @@
         {
           "date": "2026-12-10",
           "close": 31900.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 30700.0
         }
       ],
       "high_52w": null,
@@ -2939,17 +2943,13 @@
       }
     },
     "005380.KS": {
-      "price": 276500.0,
-      "quote_date": "2026-12-10",
+      "price": 274000.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 273500.0,
-      "change": 3000.0,
-      "change_pct": 1.0969,
+      "previous_close": 276500.0,
+      "change": -2500.0,
+      "change_pct": -0.9042,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 393000.0
-        },
         {
           "date": "2026-09-08",
           "close": 385000.0
@@ -3205,6 +3205,10 @@
         {
           "date": "2026-12-10",
           "close": 276500.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 274000.0
         }
       ],
       "high_52w": null,
@@ -3253,17 +3257,13 @@
       }
     },
     "000270.KS": {
-      "price": 98100.0,
-      "quote_date": "2026-12-10",
+      "price": 98200.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 98200.0,
-      "change": -100.0,
-      "change_pct": -0.1018,
+      "previous_close": 98100.0,
+      "change": 100.0,
+      "change_pct": 0.1019,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 128400.0
-        },
         {
           "date": "2026-09-08",
           "close": 125400.0
@@ -3519,6 +3519,10 @@
         {
           "date": "2026-12-10",
           "close": 98100.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 98200.0
         }
       ],
       "high_52w": null,
@@ -3567,17 +3571,13 @@
       }
     },
     "012330.KS": {
-      "price": 385500.0,
-      "quote_date": "2026-12-10",
+      "price": 381000.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 378000.0,
-      "change": 7500.0,
-      "change_pct": 1.9841,
+      "previous_close": 385500.0,
+      "change": -4500.0,
+      "change_pct": -1.1673,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 432000.0
-        },
         {
           "date": "2026-09-08",
           "close": 415000.0
@@ -3833,6 +3833,10 @@
         {
           "date": "2026-12-10",
           "close": 385500.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 381000.0
         }
       ],
       "high_52w": null,
@@ -3881,17 +3885,13 @@
       }
     },
     "373220.KS": {
-      "price": 338000.0,
-      "quote_date": "2026-12-10",
+      "price": 335000.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 331500.0,
-      "change": 6500.0,
-      "change_pct": 1.9608,
+      "previous_close": 338000.0,
+      "change": -3000.0,
+      "change_pct": -0.8876,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 362500.0
-        },
         {
           "date": "2026-09-08",
           "close": 348500.0
@@ -4147,6 +4147,10 @@
         {
           "date": "2026-12-10",
           "close": 338000.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 335000.0
         }
       ],
       "high_52w": null,
@@ -4195,17 +4199,13 @@
       }
     },
     "006400.KS": {
-      "price": 473000.0,
-      "quote_date": "2026-12-10",
+      "price": 460000.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 461000.0,
-      "change": 12000.0,
-      "change_pct": 2.603,
+      "previous_close": 473000.0,
+      "change": -13000.0,
+      "change_pct": -2.7484,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 541000.0
-        },
         {
           "date": "2026-09-08",
           "close": 530000.0
@@ -4461,6 +4461,10 @@
         {
           "date": "2026-12-10",
           "close": 473000.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 460000.0
         }
       ],
       "high_52w": null,
@@ -4509,17 +4513,13 @@
       }
     },
     "051910.KS": {
-      "price": 259500.0,
-      "quote_date": "2026-12-10",
+      "price": 250500.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 256000.0,
-      "change": 3500.0,
-      "change_pct": 1.3672,
+      "previous_close": 259500.0,
+      "change": -9000.0,
+      "change_pct": -3.4682,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 279500.0
-        },
         {
           "date": "2026-09-08",
           "close": 270000.0
@@ -4775,6 +4775,10 @@
         {
           "date": "2026-12-10",
           "close": 259500.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 250500.0
         }
       ],
       "high_52w": null,
@@ -4823,17 +4827,13 @@
       }
     },
     "247540.KQ": {
-      "price": 98500.0,
-      "quote_date": "2026-12-10",
+      "price": 95200.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 96900.0,
-      "change": 1600.0,
-      "change_pct": 1.6512,
+      "previous_close": 98500.0,
+      "change": -3300.0,
+      "change_pct": -3.3503,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 106700.0
-        },
         {
           "date": "2026-09-08",
           "close": 104800.0
@@ -5089,6 +5089,10 @@
         {
           "date": "2026-12-10",
           "close": 98500.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 95200.0
         }
       ],
       "high_52w": null,
@@ -5137,17 +5141,13 @@
       }
     },
     "086520.KQ": {
-      "price": 74600.0,
-      "quote_date": "2026-12-10",
+      "price": 71500.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 73700.0,
-      "change": 900.0,
-      "change_pct": 1.2212,
+      "previous_close": 74600.0,
+      "change": -3100.0,
+      "change_pct": -4.1555,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 82500.0
-        },
         {
           "date": "2026-09-08",
           "close": 81100.0
@@ -5403,6 +5403,10 @@
         {
           "date": "2026-12-10",
           "close": 74600.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 71500.0
         }
       ],
       "high_52w": null,
@@ -5451,17 +5455,13 @@
       }
     },
     "207940.KS": {
-      "price": 1451000.0,
-      "quote_date": "2026-12-10",
+      "price": 1449000.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 1425000.0,
-      "change": 26000.0,
-      "change_pct": 1.8246,
+      "previous_close": 1451000.0,
+      "change": -2000.0,
+      "change_pct": -0.1378,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 1454715.0
-        },
         {
           "date": "2026-09-08",
           "close": 1428915.0
@@ -5717,6 +5717,10 @@
         {
           "date": "2026-12-10",
           "close": 1451000.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 1449000.0
         }
       ],
       "high_52w": null,
@@ -5765,17 +5769,13 @@
       }
     },
     "068270.KS": {
-      "price": 222000.0,
-      "quote_date": "2026-12-10",
+      "price": 218500.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
       "previous_close": 222000.0,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "change": -3500.0,
+      "change_pct": -1.5766,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 186300.0
-        },
         {
           "date": "2026-09-08",
           "close": 183100.0
@@ -6031,6 +6031,10 @@
         {
           "date": "2026-12-10",
           "close": 222000.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 218500.0
         }
       ],
       "high_52w": null,
@@ -6079,17 +6083,13 @@
       }
     },
     "000100.KS": {
-      "price": 79200.0,
-      "quote_date": "2026-12-10",
+      "price": 76800.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 78900.0,
-      "change": 300.0,
-      "change_pct": 0.3802,
+      "previous_close": 79200.0,
+      "change": -2400.0,
+      "change_pct": -3.0303,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 80700.0
-        },
         {
           "date": "2026-09-08",
           "close": 79100.0
@@ -6345,6 +6345,10 @@
         {
           "date": "2026-12-10",
           "close": 79200.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 76800.0
         }
       ],
       "high_52w": null,
@@ -6393,17 +6397,13 @@
       }
     },
     "105560.KS": {
-      "price": 153600.0,
-      "quote_date": "2026-12-10",
+      "price": 146300.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 154800.0,
-      "change": -1200.0,
-      "change_pct": -0.7752,
+      "previous_close": 153600.0,
+      "change": -7300.0,
+      "change_pct": -4.7526,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 175900.0
-        },
         {
           "date": "2026-09-08",
           "close": 173700.0
@@ -6659,6 +6659,10 @@
         {
           "date": "2026-12-10",
           "close": 153600.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 146300.0
         }
       ],
       "high_52w": null,
@@ -6707,17 +6711,13 @@
       }
     },
     "055550.KS": {
-      "price": 92000.0,
-      "quote_date": "2026-12-10",
+      "price": 86700.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 92900.0,
-      "change": -900.0,
-      "change_pct": -0.9688,
+      "previous_close": 92000.0,
+      "change": -5300.0,
+      "change_pct": -5.7609,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 113900.0
-        },
         {
           "date": "2026-09-08",
           "close": 113200.0
@@ -6973,6 +6973,10 @@
         {
           "date": "2026-12-10",
           "close": 92000.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 86700.0
         }
       ],
       "high_52w": null,
@@ -7021,17 +7025,13 @@
       }
     },
     "086790.KS": {
-      "price": 125700.0,
-      "quote_date": "2026-12-10",
+      "price": 115800.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 127100.0,
-      "change": -1400.0,
-      "change_pct": -1.1015,
+      "previous_close": 125700.0,
+      "change": -9900.0,
+      "change_pct": -7.8759,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 138900.0
-        },
         {
           "date": "2026-09-08",
           "close": 136800.0
@@ -7287,6 +7287,10 @@
         {
           "date": "2026-12-10",
           "close": 125700.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 115800.0
         }
       ],
       "high_52w": null,
@@ -7335,17 +7339,13 @@
       }
     },
     "316140.KS": {
-      "price": 32800.0,
-      "quote_date": "2026-12-10",
+      "price": 31250.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 33600.0,
-      "change": -800.0,
-      "change_pct": -2.381,
+      "previous_close": 32800.0,
+      "change": -1550.0,
+      "change_pct": -4.7256,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 34200.0
-        },
         {
           "date": "2026-09-08",
           "close": 34050.0
@@ -7601,6 +7601,10 @@
         {
           "date": "2026-12-10",
           "close": 32800.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 31250.0
         }
       ],
       "high_52w": null,
@@ -7649,17 +7653,13 @@
       }
     },
     "017670.KS": {
-      "price": 73600.0,
-      "quote_date": "2026-12-10",
+      "price": 72300.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 71200.0,
-      "change": 2400.0,
-      "change_pct": 3.3708,
+      "previous_close": 73600.0,
+      "change": -1300.0,
+      "change_pct": -1.7663,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 93800.0
-        },
         {
           "date": "2026-09-08",
           "close": 92400.0
@@ -7915,6 +7915,10 @@
         {
           "date": "2026-12-10",
           "close": 73600.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 72300.0
         }
       ],
       "high_52w": null,
@@ -7963,17 +7967,13 @@
       }
     },
     "030200.KS": {
-      "price": 45950.0,
-      "quote_date": "2026-12-10",
+      "price": 45400.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 46300.0,
-      "change": -350.0,
-      "change_pct": -0.7559,
+      "previous_close": 45950.0,
+      "change": -550.0,
+      "change_pct": -1.197,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 54900.0
-        },
         {
           "date": "2026-09-08",
           "close": 54300.0
@@ -8229,6 +8229,10 @@
         {
           "date": "2026-12-10",
           "close": 45950.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 45400.0
         }
       ],
       "high_52w": null,
@@ -8277,17 +8281,13 @@
       }
     },
     "015760.KS": {
-      "price": 27200.0,
-      "quote_date": "2026-12-10",
+      "price": 27050.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 26750.0,
-      "change": 450.0,
-      "change_pct": 1.6822,
+      "previous_close": 27200.0,
+      "change": -150.0,
+      "change_pct": -0.5515,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 32750.0
-        },
         {
           "date": "2026-09-08",
           "close": 34100.0
@@ -8543,6 +8543,10 @@
         {
           "date": "2026-12-10",
           "close": 27200.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 27050.0
         }
       ],
       "high_52w": null,
@@ -8591,17 +8595,13 @@
       }
     },
     "034020.KS": {
-      "price": 49950.0,
-      "quote_date": "2026-12-10",
+      "price": 48500.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 49650.0,
-      "change": 300.0,
-      "change_pct": 0.6042,
+      "previous_close": 49950.0,
+      "change": -1450.0,
+      "change_pct": -2.9029,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 87900.0
-        },
         {
           "date": "2026-09-08",
           "close": 89500.0
@@ -8857,6 +8857,10 @@
         {
           "date": "2026-12-10",
           "close": 49950.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 48500.0
         }
       ],
       "high_52w": null,
@@ -8905,17 +8909,13 @@
       }
     },
     "009540.KS": {
-      "price": 253000.0,
-      "quote_date": "2026-12-10",
+      "price": 257000.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 256500.0,
-      "change": -3500.0,
-      "change_pct": -1.3645,
+      "previous_close": 253000.0,
+      "change": 4000.0,
+      "change_pct": 1.581,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 351500.0
-        },
         {
           "date": "2026-09-08",
           "close": 346500.0
@@ -9171,6 +9171,10 @@
         {
           "date": "2026-12-10",
           "close": 253000.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 257000.0
         }
       ],
       "high_52w": null,
@@ -9219,17 +9223,13 @@
       }
     },
     "010140.KS": {
-      "price": 15880.0,
-      "quote_date": "2026-12-10",
+      "price": 15700.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 15770.0,
-      "change": 110.0,
-      "change_pct": 0.6975,
+      "previous_close": 15880.0,
+      "change": -180.0,
+      "change_pct": -1.1335,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 21400.0
-        },
         {
           "date": "2026-09-08",
           "close": 21300.0
@@ -9485,6 +9485,10 @@
         {
           "date": "2026-12-10",
           "close": 15880.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 15700.0
         }
       ],
       "high_52w": null,
@@ -9533,17 +9537,13 @@
       }
     },
     "042660.KS": {
-      "price": 52200.0,
-      "quote_date": "2026-12-10",
+      "price": 51000.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 51700.0,
-      "change": 500.0,
-      "change_pct": 0.9671,
+      "previous_close": 52200.0,
+      "change": -1200.0,
+      "change_pct": -2.2989,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 87300.0
-        },
         {
           "date": "2026-09-08",
           "close": 86100.0
@@ -9799,6 +9799,10 @@
         {
           "date": "2026-12-10",
           "close": 52200.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 51000.0
         }
       ],
       "high_52w": null,
@@ -9847,17 +9851,13 @@
       }
     },
     "012450.KS": {
-      "price": 726000.0,
-      "quote_date": "2026-12-10",
+      "price": 706000.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 715000.0,
-      "change": 11000.0,
-      "change_pct": 1.5385,
+      "previous_close": 726000.0,
+      "change": -20000.0,
+      "change_pct": -2.7548,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 1039000.0
-        },
         {
           "date": "2026-09-08",
           "close": 1027000.0
@@ -10113,6 +10113,10 @@
         {
           "date": "2026-12-10",
           "close": 726000.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 706000.0
         }
       ],
       "high_52w": null,
@@ -10161,17 +10165,13 @@
       }
     },
     "005490.KS": {
-      "price": 286500.0,
-      "quote_date": "2026-12-10",
+      "price": 280500.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 285500.0,
-      "change": 1000.0,
-      "change_pct": 0.3503,
+      "previous_close": 286500.0,
+      "change": -6000.0,
+      "change_pct": -2.0942,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 335500.0
-        },
         {
           "date": "2026-09-08",
           "close": 328500.0
@@ -10427,6 +10427,10 @@
         {
           "date": "2026-12-10",
           "close": 286500.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 280500.0
         }
       ],
       "high_52w": null,
@@ -10475,17 +10479,13 @@
       }
     },
     "066570.KS": {
-      "price": 153100.0,
-      "quote_date": "2026-12-10",
+      "price": 147800.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 148600.0,
-      "change": 4500.0,
-      "change_pct": 3.0283,
+      "previous_close": 153100.0,
+      "change": -5300.0,
+      "change_pct": -3.4618,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 214000.0
-        },
         {
           "date": "2026-09-08",
           "close": 205000.0
@@ -10741,6 +10741,10 @@
         {
           "date": "2026-12-10",
           "close": 153100.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 147800.0
         }
       ],
       "high_52w": null,
@@ -10789,17 +10793,13 @@
       }
     },
     "352820.KS": {
-      "price": 176700.0,
-      "quote_date": "2026-12-10",
+      "price": 176600.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 172800.0,
-      "change": 3900.0,
-      "change_pct": 2.2569,
+      "previous_close": 176700.0,
+      "change": -100.0,
+      "change_pct": -0.0566,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 180800.0
-        },
         {
           "date": "2026-09-08",
           "close": 181400.0
@@ -11055,6 +11055,10 @@
         {
           "date": "2026-12-10",
           "close": 176700.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 176600.0
         }
       ],
       "high_52w": null,
@@ -11103,17 +11107,13 @@
       }
     },
     "035900.KQ": {
-      "price": 47300.0,
-      "quote_date": "2026-12-10",
+      "price": 46700.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 47100.0,
-      "change": 200.0,
-      "change_pct": 0.4246,
+      "previous_close": 47300.0,
+      "change": -600.0,
+      "change_pct": -1.2685,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 39500.0
-        },
         {
           "date": "2026-09-08",
           "close": 39550.0
@@ -11369,6 +11369,10 @@
         {
           "date": "2026-12-10",
           "close": 47300.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 46700.0
         }
       ],
       "high_52w": null,
@@ -11417,17 +11421,13 @@
       }
     },
     "323410.KS": {
-      "price": 22550.0,
-      "quote_date": "2026-12-10",
+      "price": 22000.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 22700.0,
-      "change": -150.0,
-      "change_pct": -0.6608,
+      "previous_close": 22550.0,
+      "change": -550.0,
+      "change_pct": -2.439,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 22050.0
-        },
         {
           "date": "2026-09-08",
           "close": 21900.0
@@ -11683,6 +11683,10 @@
         {
           "date": "2026-12-10",
           "close": 22550.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 22000.0
         }
       ],
       "high_52w": null,
@@ -11731,17 +11735,13 @@
       }
     },
     "069500.KS": {
-      "price": 83695.0,
-      "quote_date": "2026-12-10",
+      "price": 78885.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 82025.0,
-      "change": 1670.0,
-      "change_pct": 2.036,
+      "previous_close": 83695.0,
+      "change": -4810.0,
+      "change_pct": -5.7471,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 110663.0
-        },
         {
           "date": "2026-09-08",
           "close": 110179.0
@@ -11997,6 +11997,10 @@
         {
           "date": "2026-12-10",
           "close": 83695.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 78885.0
         }
       ],
       "high_52w": null,
@@ -12005,17 +12009,13 @@
       "fundamentals": null
     },
     "360750.KS": {
-      "price": 23630.0,
-      "quote_date": "2026-12-10",
+      "price": 23095.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 23590.0,
-      "change": 40.0,
-      "change_pct": 0.1696,
+      "previous_close": 23630.0,
+      "change": -535.0,
+      "change_pct": -2.2641,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 25599.0
-        },
         {
           "date": "2026-09-08",
           "close": 25599.0
@@ -12271,6 +12271,10 @@
         {
           "date": "2026-12-10",
           "close": 23630.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 23095.0
         }
       ],
       "high_52w": null,
@@ -12279,17 +12283,13 @@
       "fundamentals": null
     },
     "379800.KS": {
-      "price": 21420.0,
-      "quote_date": "2026-12-10",
+      "price": 20935.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 21395.0,
-      "change": 25.0,
-      "change_pct": 0.1168,
+      "previous_close": 21420.0,
+      "change": -485.0,
+      "change_pct": -2.2642,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 23205.0
-        },
         {
           "date": "2026-09-08",
           "close": 23214.0
@@ -12545,6 +12545,10 @@
         {
           "date": "2026-12-10",
           "close": 21420.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 20935.0
         }
       ],
       "high_52w": null,
@@ -12553,17 +12557,13 @@
       "fundamentals": null
     },
     "133690.KS": {
-      "price": 155000.0,
-      "quote_date": "2026-12-10",
+      "price": 151275.0,
+      "quote_date": "2026-12-11",
       "currency": "KRW",
-      "previous_close": 154115.0,
-      "change": 885.0,
-      "change_pct": 0.5742,
+      "previous_close": 155000.0,
+      "change": -3725.0,
+      "change_pct": -2.4032,
       "history": [
-        {
-          "date": "2026-09-07",
-          "close": 175700.0
-        },
         {
           "date": "2026-09-08",
           "close": 175800.0
@@ -12819,6 +12819,10 @@
         {
           "date": "2026-12-10",
           "close": 155000.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 151275.0
         }
       ],
       "high_52w": null,
