@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-10T11:06:12+00:00",
+  "updated_at": "2026-12-11T02:52:27+00:00",
   "fear_greed": {
-    "score": 28.83,
-    "rating": "fear",
-    "timestamp": "2026-12-10T10:50:01+00:00",
+    "score": 24.11,
+    "rating": "extreme fear",
+    "timestamp": "2026-12-10T23:59:49+00:00",
     "previous_close": 28.83,
     "previous_1_week": 41.94,
     "previous_1_month": 37.37,
     "previous_1_year": 36.37,
     "indicators": {
       "market_momentum_sp500": {
-        "score": 7.8,
+        "score": 1.6,
         "rating": "extreme fear"
       },
       "stock_price_strength": {
@@ -18,15 +18,15 @@
         "rating": "fear"
       },
       "stock_price_breadth": {
-        "score": 60.0,
+        "score": 57.4,
         "rating": "greed"
       },
       "put_call_options": {
-        "score": 24.8,
+        "score": 18.8,
         "rating": "extreme fear"
       },
       "junk_bond_demand": {
-        "score": 14.4,
+        "score": 5.6,
         "rating": "extreme fear"
       },
       "market_volatility_vix": {
@@ -34,15 +34,11 @@
         "rating": "neutral"
       },
       "safe_haven_demand": {
-        "score": 14.0,
+        "score": 4.6,
         "rating": "extreme fear"
       }
     },
     "history": [
-      {
-        "date": "2025-12-10",
-        "score": 36.37
-      },
       {
         "date": "2025-12-11",
         "score": 43.74
@@ -1041,30 +1037,30 @@
       },
       {
         "date": "2026-12-09",
-        "score": 28.83
+        "score": 27.91
       },
       {
         "date": "2026-12-10",
-        "score": 28.83
+        "score": 24.11
       }
     ],
     "source_url": "https://edition.cnn.com/markets/fear-and-greed",
     "source_note": "CNN USA Fear & Greed. KOSPI-specific index not provided."
   },
   "fx": {
-    "rate": 1319.63,
-    "quote_date": "2026-12-10",
+    "rate": 1321.25,
+    "quote_date": "2026-12-11",
     "source": "Frankfurter central-bank reference rates (not broker FX)"
   },
   "indices": {},
   "stocks": {
     "005930.KS": {
-      "price": 186600.0,
+      "price": 186700.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 182400.0,
-      "change": 4200.0,
-      "change_pct": 2.3026,
+      "change": 4300.0,
+      "change_pct": 2.3575,
       "history": [
         {
           "date": "2026-09-07",
@@ -1324,7 +1320,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 186600.0
+          "close": 186700.0
         }
       ],
       "high_52w": null,
@@ -1373,12 +1369,12 @@
       }
     },
     "000660.KS": {
-      "price": 1251000.0,
+      "price": 1253000.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 1232000.0,
-      "change": 19000.0,
-      "change_pct": 1.5422,
+      "change": 21000.0,
+      "change_pct": 1.7045,
       "history": [
         {
           "date": "2026-09-07",
@@ -1638,7 +1634,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 1251000.0
+          "close": 1253000.0
         }
       ],
       "high_52w": null,
@@ -1687,12 +1683,12 @@
       }
     },
     "000990.KS": {
-      "price": 79800.0,
+      "price": 79900.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 76600.0,
-      "change": 3200.0,
-      "change_pct": 4.1775,
+      "change": 3300.0,
+      "change_pct": 4.3081,
       "history": [
         {
           "date": "2026-09-07",
@@ -1952,7 +1948,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 79800.0
+          "close": 79900.0
         }
       ],
       "high_52w": null,
@@ -2001,12 +1997,12 @@
       }
     },
     "042700.KS": {
-      "price": 169100.0,
+      "price": 169300.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 170600.0,
-      "change": -1500.0,
-      "change_pct": -0.8792,
+      "change": -1300.0,
+      "change_pct": -0.762,
       "history": [
         {
           "date": "2026-09-07",
@@ -2266,7 +2262,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 169100.0
+          "close": 169300.0
         }
       ],
       "high_52w": null,
@@ -2315,12 +2311,12 @@
       }
     },
     "035420.KS": {
-      "price": 164400.0,
+      "price": 164800.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 163500.0,
-      "change": 900.0,
-      "change_pct": 0.5505,
+      "change": 1300.0,
+      "change_pct": 0.7951,
       "history": [
         {
           "date": "2026-09-07",
@@ -2580,7 +2576,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 164400.0
+          "close": 164800.0
         }
       ],
       "high_52w": null,
@@ -2943,12 +2939,12 @@
       }
     },
     "005380.KS": {
-      "price": 276000.0,
+      "price": 276500.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 273500.0,
-      "change": 2500.0,
-      "change_pct": 0.9141,
+      "change": 3000.0,
+      "change_pct": 1.0969,
       "history": [
         {
           "date": "2026-09-07",
@@ -3208,7 +3204,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 276000.0
+          "close": 276500.0
         }
       ],
       "high_52w": null,
@@ -3257,12 +3253,12 @@
       }
     },
     "000270.KS": {
-      "price": 98000.0,
+      "price": 98100.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 98200.0,
-      "change": -200.0,
-      "change_pct": -0.2037,
+      "change": -100.0,
+      "change_pct": -0.1018,
       "history": [
         {
           "date": "2026-09-07",
@@ -3522,7 +3518,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 98000.0
+          "close": 98100.0
         }
       ],
       "high_52w": null,
@@ -3571,12 +3567,12 @@
       }
     },
     "012330.KS": {
-      "price": 385000.0,
+      "price": 385500.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 378000.0,
-      "change": 7000.0,
-      "change_pct": 1.8519,
+      "change": 7500.0,
+      "change_pct": 1.9841,
       "history": [
         {
           "date": "2026-09-07",
@@ -3836,7 +3832,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 385000.0
+          "close": 385500.0
         }
       ],
       "high_52w": null,
@@ -4199,12 +4195,12 @@
       }
     },
     "006400.KS": {
-      "price": 472000.0,
+      "price": 473000.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 461000.0,
-      "change": 11000.0,
-      "change_pct": 2.3861,
+      "change": 12000.0,
+      "change_pct": 2.603,
       "history": [
         {
           "date": "2026-09-07",
@@ -4464,7 +4460,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 472000.0
+          "close": 473000.0
         }
       ],
       "high_52w": null,
@@ -4513,12 +4509,12 @@
       }
     },
     "051910.KS": {
-      "price": 259000.0,
+      "price": 259500.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 256000.0,
-      "change": 3000.0,
-      "change_pct": 1.1719,
+      "change": 3500.0,
+      "change_pct": 1.3672,
       "history": [
         {
           "date": "2026-09-07",
@@ -4778,7 +4774,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 259000.0
+          "close": 259500.0
         }
       ],
       "high_52w": null,
@@ -4827,12 +4823,12 @@
       }
     },
     "247540.KQ": {
-      "price": 98400.0,
+      "price": 98500.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 96900.0,
-      "change": 1500.0,
-      "change_pct": 1.548,
+      "change": 1600.0,
+      "change_pct": 1.6512,
       "history": [
         {
           "date": "2026-09-07",
@@ -5092,7 +5088,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 98400.0
+          "close": 98500.0
         }
       ],
       "high_52w": null,
@@ -5141,12 +5137,12 @@
       }
     },
     "086520.KQ": {
-      "price": 74300.0,
+      "price": 74600.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 73700.0,
-      "change": 600.0,
-      "change_pct": 0.8141,
+      "change": 900.0,
+      "change_pct": 1.2212,
       "history": [
         {
           "date": "2026-09-07",
@@ -5406,7 +5402,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 74300.0
+          "close": 74600.0
         }
       ],
       "high_52w": null,
@@ -5455,12 +5451,12 @@
       }
     },
     "207940.KS": {
-      "price": 1452000.0,
+      "price": 1451000.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 1425000.0,
-      "change": 27000.0,
-      "change_pct": 1.8947,
+      "change": 26000.0,
+      "change_pct": 1.8246,
       "history": [
         {
           "date": "2026-09-07",
@@ -5720,7 +5716,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 1452000.0
+          "close": 1451000.0
         }
       ],
       "high_52w": null,
@@ -5769,12 +5765,12 @@
       }
     },
     "068270.KS": {
-      "price": 221500.0,
+      "price": 222000.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 222000.0,
-      "change": -500.0,
-      "change_pct": -0.2252,
+      "change": 0.0,
+      "change_pct": 0.0,
       "history": [
         {
           "date": "2026-09-07",
@@ -6034,7 +6030,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 221500.0
+          "close": 222000.0
         }
       ],
       "high_52w": null,
@@ -6397,12 +6393,12 @@
       }
     },
     "105560.KS": {
-      "price": 153300.0,
+      "price": 153600.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 154800.0,
-      "change": -1500.0,
-      "change_pct": -0.969,
+      "change": -1200.0,
+      "change_pct": -0.7752,
       "history": [
         {
           "date": "2026-09-07",
@@ -6662,7 +6658,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 153300.0
+          "close": 153600.0
         }
       ],
       "high_52w": null,
@@ -6711,12 +6707,12 @@
       }
     },
     "055550.KS": {
-      "price": 91900.0,
+      "price": 92000.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 92900.0,
-      "change": -1000.0,
-      "change_pct": -1.0764,
+      "change": -900.0,
+      "change_pct": -0.9688,
       "history": [
         {
           "date": "2026-09-07",
@@ -6976,7 +6972,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 91900.0
+          "close": 92000.0
         }
       ],
       "high_52w": null,
@@ -7025,12 +7021,12 @@
       }
     },
     "086790.KS": {
-      "price": 125800.0,
+      "price": 125700.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 127100.0,
-      "change": -1300.0,
-      "change_pct": -1.0228,
+      "change": -1400.0,
+      "change_pct": -1.1015,
       "history": [
         {
           "date": "2026-09-07",
@@ -7290,7 +7286,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 125800.0
+          "close": 125700.0
         }
       ],
       "high_52w": null,
@@ -7339,12 +7335,12 @@
       }
     },
     "316140.KS": {
-      "price": 32750.0,
+      "price": 32800.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 33600.0,
-      "change": -850.0,
-      "change_pct": -2.5298,
+      "change": -800.0,
+      "change_pct": -2.381,
       "history": [
         {
           "date": "2026-09-07",
@@ -7604,7 +7600,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 32750.0
+          "close": 32800.0
         }
       ],
       "high_52w": null,
@@ -7653,12 +7649,12 @@
       }
     },
     "017670.KS": {
-      "price": 73300.0,
+      "price": 73600.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 71200.0,
-      "change": 2100.0,
-      "change_pct": 2.9494,
+      "change": 2400.0,
+      "change_pct": 3.3708,
       "history": [
         {
           "date": "2026-09-07",
@@ -7918,7 +7914,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 73300.0
+          "close": 73600.0
         }
       ],
       "high_52w": null,
@@ -8281,12 +8277,12 @@
       }
     },
     "015760.KS": {
-      "price": 27100.0,
+      "price": 27200.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 26750.0,
-      "change": 350.0,
-      "change_pct": 1.3084,
+      "change": 450.0,
+      "change_pct": 1.6822,
       "history": [
         {
           "date": "2026-09-07",
@@ -8546,7 +8542,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 27100.0
+          "close": 27200.0
         }
       ],
       "high_52w": null,
@@ -8595,12 +8591,12 @@
       }
     },
     "034020.KS": {
-      "price": 49850.0,
+      "price": 49950.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 49650.0,
-      "change": 200.0,
-      "change_pct": 0.4028,
+      "change": 300.0,
+      "change_pct": 0.6042,
       "history": [
         {
           "date": "2026-09-07",
@@ -8860,7 +8856,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 49850.0
+          "close": 49950.0
         }
       ],
       "high_52w": null,
@@ -8909,12 +8905,12 @@
       }
     },
     "009540.KS": {
-      "price": 253500.0,
+      "price": 253000.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 256500.0,
-      "change": -3000.0,
-      "change_pct": -1.1696,
+      "change": -3500.0,
+      "change_pct": -1.3645,
       "history": [
         {
           "date": "2026-09-07",
@@ -9174,7 +9170,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 253500.0
+          "close": 253000.0
         }
       ],
       "high_52w": null,
@@ -9223,12 +9219,12 @@
       }
     },
     "010140.KS": {
-      "price": 15890.0,
+      "price": 15880.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 15770.0,
-      "change": 120.0,
-      "change_pct": 0.7609,
+      "change": 110.0,
+      "change_pct": 0.6975,
       "history": [
         {
           "date": "2026-09-07",
@@ -9488,7 +9484,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 15890.0
+          "close": 15880.0
         }
       ],
       "high_52w": null,
@@ -11107,12 +11103,12 @@
       }
     },
     "035900.KQ": {
-      "price": 47350.0,
+      "price": 47300.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 47100.0,
-      "change": 250.0,
-      "change_pct": 0.5308,
+      "change": 200.0,
+      "change_pct": 0.4246,
       "history": [
         {
           "date": "2026-09-07",
@@ -11372,7 +11368,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 47350.0
+          "close": 47300.0
         }
       ],
       "high_52w": null,
@@ -11421,12 +11417,12 @@
       }
     },
     "323410.KS": {
-      "price": 22500.0,
+      "price": 22550.0,
       "quote_date": "2026-12-10",
       "currency": "KRW",
       "previous_close": 22700.0,
-      "change": -200.0,
-      "change_pct": -0.8811,
+      "change": -150.0,
+      "change_pct": -0.6608,
       "history": [
         {
           "date": "2026-09-07",
@@ -11686,7 +11682,7 @@
         },
         {
           "date": "2026-12-10",
-          "close": 22500.0
+          "close": 22550.0
         }
       ],
       "high_52w": null,
@@ -13106,40 +13102,40 @@
     }
   },
   "warnings": [
-    "AAPL 종가 미갱신: Yahoo: PROVIDER_RATE_LIMIT_429: https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=6mo&; Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "MSFT 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "NVDA 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "GOOGL 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "AMZN 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "META 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "TSLA 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "AVGO 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "AMD 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "MU 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "TSM 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "ASML 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "PLTR 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "BRK-B 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "JPM 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "KO 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "PEP 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "JNJ 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "WMT 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "COST 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "V 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "XOM 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "VOO 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "QQQ 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "QQQM 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "SPY 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "SCHD 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "JEPQ 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "SGOV 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "VTI 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "SOXX 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "SMH 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "GLD 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
-    "TLT 종가 미갱신: Stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=",
+    "AAPL 종가 미갱신: Yahoo: PROVIDER_RATE_LIMIT_429: https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=6mo&; Stooq: Stooq CSV unavailable; provider may require an API key or deny CI traffic",
+    "MSFT 종가 미갱신: all providers unavailable",
+    "NVDA 종가 미갱신: all providers unavailable",
+    "GOOGL 종가 미갱신: all providers unavailable",
+    "AMZN 종가 미갱신: all providers unavailable",
+    "META 종가 미갱신: all providers unavailable",
+    "TSLA 종가 미갱신: all providers unavailable",
+    "AVGO 종가 미갱신: all providers unavailable",
+    "AMD 종가 미갱신: all providers unavailable",
+    "MU 종가 미갱신: all providers unavailable",
+    "TSM 종가 미갱신: all providers unavailable",
+    "ASML 종가 미갱신: all providers unavailable",
+    "PLTR 종가 미갱신: all providers unavailable",
+    "BRK-B 종가 미갱신: all providers unavailable",
+    "JPM 종가 미갱신: all providers unavailable",
+    "KO 종가 미갱신: all providers unavailable",
+    "PEP 종가 미갱신: all providers unavailable",
+    "JNJ 종가 미갱신: all providers unavailable",
+    "WMT 종가 미갱신: all providers unavailable",
+    "COST 종가 미갱신: all providers unavailable",
+    "V 종가 미갱신: all providers unavailable",
+    "XOM 종가 미갱신: all providers unavailable",
+    "VOO 종가 미갱신: all providers unavailable",
+    "QQQ 종가 미갱신: all providers unavailable",
+    "QQQM 종가 미갱신: all providers unavailable",
+    "SPY 종가 미갱신: all providers unavailable",
+    "SCHD 종가 미갱신: all providers unavailable",
+    "JEPQ 종가 미갱신: all providers unavailable",
+    "SGOV 종가 미갱신: all providers unavailable",
+    "VTI 종가 미갱신: all providers unavailable",
+    "SOXX 종가 미갱신: all providers unavailable",
+    "SMH 종가 미갱신: all providers unavailable",
+    "GLD 종가 미갱신: all providers unavailable",
+    "TLT 종가 미갱신: all providers unavailable",
     "^KS11 종가 미갱신: all providers unavailable",
     "^KQ11 종가 미갱신: all providers unavailable",
     "^GSPC 종가 미갱신: all providers unavailable",
